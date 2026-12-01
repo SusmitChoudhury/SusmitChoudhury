@@ -1,50 +1,50 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 440" width="1200" height="440">
   <defs>
     <linearGradient id="canvasBg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#09090b"/>
-      <stop offset="55%" stop-color="#101014"/>
-      <stop offset="100%" stop-color="#0c0c10"/>
+      <stop offset="0%" stop-color="#0b1120"/>
+      <stop offset="55%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#111827"/>
     </linearGradient>
 
     <radialGradient id="studioSpot" cx="50%" cy="45%" r="55%">
-      <stop offset="0%" stop-color="#d4a574" stop-opacity="0.14"/>
-      <stop offset="50%" stop-color="#f5f5f4" stop-opacity="0.04"/>
-      <stop offset="100%" stop-color="#09090b" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#3b82f6" stop-opacity="0.18"/>
+      <stop offset="50%" stop-color="#10b981" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#0b1120" stop-opacity="0"/>
     </radialGradient>
 
     <radialGradient id="coreWarm" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#fffbeb" stop-opacity="0.65"/>
-      <stop offset="45%" stop-color="#d4a574" stop-opacity="0.28"/>
-      <stop offset="100%" stop-color="#09090b" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#fef3c7" stop-opacity="0.72"/>
+      <stop offset="45%" stop-color="#10b981" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0"/>
     </radialGradient>
 
     <linearGradient id="glassTop" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.14"/>
-      <stop offset="100%" stop-color="#d4a574" stop-opacity="0.06"/>
+      <stop offset="0%" stop-color="#60a5fa" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#34d399" stop-opacity="0.12"/>
     </linearGradient>
     <linearGradient id="glassLeft" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.08"/>
-      <stop offset="100%" stop-color="#18181b" stop-opacity="0.48"/>
+      <stop offset="0%" stop-color="#3b82f6" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0.58"/>
     </linearGradient>
     <linearGradient id="glassRight" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#27272a" stop-opacity="0.24"/>
-      <stop offset="100%" stop-color="#09090b" stop-opacity="0.68"/>
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#090d16" stop-opacity="0.72"/>
     </linearGradient>
 
-    <linearGradient id="brassRule" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#d4a574" stop-opacity="0.1"/>
-      <stop offset="50%" stop-color="#e5b985"/>
-      <stop offset="100%" stop-color="#d4a574" stop-opacity="0.1"/>
+    <linearGradient id="studioGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#34d399"/>
+      <stop offset="50%" stop-color="#60a5fa"/>
+      <stop offset="100%" stop-color="#fbbf24"/>
     </linearGradient>
 
     <linearGradient id="sheenGrad" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.03"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.035"/>
       <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
     </linearGradient>
 
     <pattern id="microDots" width="28" height="28" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r="0.9" fill="#a1a1aa" fill-opacity="0.12"/>
+      <circle cx="2" cy="2" r="0.9" fill="#94a3b8" fill-opacity="0.14"/>
     </pattern>
 
     <filter id="softShadow" x="-30%" y="-30%" width="160%" height="160%">
@@ -67,9 +67,9 @@
     </rect>
   </g>
 
-  <rect x="0.75" y="0.75" width="1198.5" height="438.5" rx="20" fill="none" stroke="#ffffff" stroke-opacity="0.10" stroke-width="1.5"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="438.5" rx="20" fill="none" stroke="url(#studioGrad)" stroke-opacity="0.32" stroke-width="1.5"/>
 
-  <g stroke="#d4a574" stroke-opacity="0.45" stroke-width="1.2" fill="none">
+  <g stroke="#fbbf24" stroke-opacity="0.55" stroke-width="1.2" fill="none">
     <path d="M 18,28 L 18,18 L 28,18"/>
     <path d="M 1172,18 L 1182,18 L 1182,28"/>
     <path d="M 18,412 L 18,422 L 28,422"/>
@@ -78,218 +78,217 @@
 
   <!-- ==================== LEFT COLUMN: EDITORIAL DOSSIER ==================== -->
   <g transform="translate(46, 36)">
-    <rect x="0" y="0" width="256" height="28" rx="14" fill="#141418" stroke="#ffffff" stroke-opacity="0.12" stroke-width="1"/>
-    <circle cx="16" cy="14" r="3.5" fill="#d4a574">
-      <animate attributeName="opacity" values="1;0.35;1" dur="2.4s" repeatCount="indefinite"/>
+    <rect x="0" y="0" width="256" height="28" rx="14" fill="#131c2e" stroke="#10b981" stroke-opacity="0.4" stroke-width="1"/>
+    <circle cx="16" cy="14" r="3.6" fill="#10b981">
+      <animate attributeName="opacity" values="1;0.35;1" dur="2.2s" repeatCount="indefinite"/>
     </circle>
-    <text x="29" y="18" font-family="Consolas,Menlo,monospace" font-size="11" font-weight="600" fill="#e4e4e7" letter-spacing="1.1">PUNJAB, INDIA · AI SYSTEMS</text>
+    <text x="29" y="18" font-family="Consolas,Menlo,monospace" font-size="11" font-weight="600" fill="#e2e8f0" letter-spacing="1.1">PUNJAB, INDIA · AI SYSTEMS</text>
 
-    <text x="586" y="18" text-anchor="end" font-family="Consolas,Menlo,monospace" font-size="11" fill="#71717a" letter-spacing="1.5">02 // ENGINEER DOSSIER</text>
+    <text x="586" y="18" text-anchor="end" font-family="Consolas,Menlo,monospace" font-size="11" fill="#64748b" letter-spacing="1.5">02 // ENGINEER DOSSIER</text>
 
-    <text x="0" y="68" font-family="Segoe UI,system-ui,-apple-system,sans-serif" font-size="34" font-weight="800" fill="#fafafa" letter-spacing="-0.5">
+    <text x="0" y="68" font-family="Segoe UI,system-ui,-apple-system,sans-serif" font-size="34" font-weight="800" fill="#f8fafc" letter-spacing="-0.5">
       Susmit Choudhury
     </text>
-    <text x="0" y="98" font-family="Segoe UI,system-ui,-apple-system,sans-serif" font-size="18" font-weight="600" fill="#d4a574">
+    <text x="0" y="98" font-family="Segoe UI,system-ui,-apple-system,sans-serif" font-size="18" font-weight="700" fill="url(#studioGrad)">
       Designing intelligent systems where data, LLMs &amp; craft converge.
     </text>
 
-    <rect x="0" y="116" width="586" height="1" fill="#27272a"/>
-    <rect x="0" y="115.5" width="120" height="2" rx="1" fill="url(#brassRule)">
+    <rect x="0" y="116" width="586" height="1" fill="#1e293b"/>
+    <rect x="0" y="115.5" width="120" height="2" rx="1" fill="url(#studioGrad)">
       <animate attributeName="x" values="0;466;0" dur="7s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1"/>
     </rect>
 
-    <!-- 2x2 Architectural Bento Spec Grid -->
+    <!-- 2x2 Color-Accented Bento Spec Grid -->
     <g transform="translate(0, 134)">
-      <rect width="284" height="82" rx="12" fill="#121216" stroke="#ffffff" stroke-opacity="0.08" stroke-width="1"/>
-      <circle cx="16" cy="21" r="2.5" fill="#d4a574"/>
-      <text x="26" y="25" font-family="Consolas,Menlo,monospace" font-size="10.5" font-weight="700" fill="#a1a1aa" letter-spacing="1.4">IDENTITY &amp; ROLE</text>
-      <text x="16" y="48" font-family="Segoe UI,system-ui,sans-serif" font-size="15" font-weight="700" fill="#fafafa">Data Science &amp; ML Engineer</text>
-      <text x="16" y="67" font-family="Segoe UI,system-ui,sans-serif" font-size="12" fill="#a1a1aa">AI Implementation · Founder @ EdgeLab</text>
+      <rect width="284" height="82" rx="12" fill="#131c2e" stroke="#34d399" stroke-opacity="0.22" stroke-width="1"/>
+      <rect x="0" y="16" width="3" height="50" rx="1.5" fill="#10b981"/>
+      <text x="16" y="25" font-family="Consolas,Menlo,monospace" font-size="10.5" font-weight="700" fill="#34d399" letter-spacing="1.4">IDENTITY &amp; ROLE</text>
+      <text x="16" y="48" font-family="Segoe UI,system-ui,sans-serif" font-size="15" font-weight="700" fill="#f8fafc">Data Science &amp; ML Engineer</text>
+      <text x="16" y="67" font-family="Segoe UI,system-ui,sans-serif" font-size="12" fill="#94a3b8">AI Implementation · Founder @ EdgeLab</text>
     </g>
 
     <g transform="translate(302, 134)">
-      <rect width="284" height="82" rx="12" fill="#121216" stroke="#ffffff" stroke-opacity="0.08" stroke-width="1"/>
-      <circle cx="16" cy="21" r="2.5" fill="#e4e4e7"/>
-      <text x="26" y="25" font-family="Consolas,Menlo,monospace" font-size="10.5" font-weight="700" fill="#a1a1aa" letter-spacing="1.4">DEGREE</text>
-      <text x="16" y="48" font-family="Segoe UI,system-ui,sans-serif" font-size="15" font-weight="700" fill="#fafafa">B.Tech CSE (Data Science &amp; ML)</text>
-      <text x="16" y="67" font-family="Segoe UI,system-ui,sans-serif" font-size="12" fill="#a1a1aa">Lovely Professional University</text>
+      <rect width="284" height="82" rx="12" fill="#131c2e" stroke="#60a5fa" stroke-opacity="0.22" stroke-width="1"/>
+      <rect x="0" y="16" width="3" height="50" rx="1.5" fill="#3b82f6"/>
+      <text x="16" y="25" font-family="Consolas,Menlo,monospace" font-size="10.5" font-weight="700" fill="#60a5fa" letter-spacing="1.4">DEGREE</text>
+      <text x="16" y="48" font-family="Segoe UI,system-ui,sans-serif" font-size="15" font-weight="700" fill="#f8fafc">B.Tech CSE (Data Science &amp; ML)</text>
+      <text x="16" y="67" font-family="Segoe UI,system-ui,sans-serif" font-size="12" fill="#94a3b8">Lovely Professional University</text>
     </g>
 
     <g transform="translate(0, 230)">
-      <rect width="292" height="82" rx="12" fill="#121216" stroke="#ffffff" stroke-opacity="0.08" stroke-width="1"/>
-      <circle cx="15" cy="21" r="2.5" fill="#d4a574"/>
-      <text x="25" y="25" font-family="Consolas,Menlo,monospace" font-size="10.5" font-weight="700" fill="#a1a1aa" letter-spacing="1.4">AI IMPLEMENTATION</text>
-      <text x="15" y="48" font-family="Segoe UI,system-ui,sans-serif" font-size="13.8" font-weight="700" fill="#fafafa">GPT · Gemini · Grok · Kimi · LLaMA</text>
-      <text x="15" y="67" font-family="Segoe UI,system-ui,sans-serif" font-size="10.8" fill="#a1a1aa">n8n · Antigravity · Cursor · Whisper · ElevenLabs</text>
+      <rect width="292" height="82" rx="12" fill="#131c2e" stroke="#fb923c" stroke-opacity="0.22" stroke-width="1"/>
+      <rect x="0" y="16" width="3" height="50" rx="1.5" fill="#f97316"/>
+      <text x="15" y="25" font-family="Consolas,Menlo,monospace" font-size="10.5" font-weight="700" fill="#fb923c" letter-spacing="1.4">AI IMPLEMENTATION</text>
+      <text x="15" y="48" font-family="Segoe UI,system-ui,sans-serif" font-size="13.8" font-weight="700" fill="#f8fafc">GPT · Gemini · Grok · Kimi · LLaMA</text>
+      <text x="15" y="67" font-family="Segoe UI,system-ui,sans-serif" font-size="10.8" fill="#94a3b8">n8n · Antigravity · Cursor · Whisper · ElevenLabs</text>
     </g>
 
     <g transform="translate(304, 230)">
-      <rect width="282" height="82" rx="12" fill="#121216" stroke="#ffffff" stroke-opacity="0.08" stroke-width="1"/>
-      <circle cx="16" cy="21" r="2.5" fill="#e4e4e7"/>
-      <text x="26" y="25" font-family="Consolas,Menlo,monospace" font-size="10.5" font-weight="700" fill="#a1a1aa" letter-spacing="1.4">NORTH STAR</text>
-      <text x="16" y="48" font-family="Segoe UI,system-ui,sans-serif" font-size="15" font-weight="700" fill="#fafafa">Production AI Systems</text>
-      <text x="16" y="67" font-family="Segoe UI,system-ui,sans-serif" font-size="12" fill="#a1a1aa">Agents, Voice AI &amp; Automated Pipelines</text>
+      <rect width="282" height="82" rx="12" fill="#131c2e" stroke="#fbbf24" stroke-opacity="0.22" stroke-width="1"/>
+      <rect x="0" y="16" width="3" height="50" rx="1.5" fill="#f59e0b"/>
+      <text x="16" y="25" font-family="Consolas,Menlo,monospace" font-size="10.5" font-weight="700" fill="#fbbf24" letter-spacing="1.4">NORTH STAR</text>
+      <text x="16" y="48" font-family="Segoe UI,system-ui,sans-serif" font-size="15" font-weight="700" fill="#f8fafc">Production AI Systems</text>
+      <text x="16" y="67" font-family="Segoe UI,system-ui,sans-serif" font-size="12" fill="#94a3b8">Agents, Voice AI &amp; Automated Pipelines</text>
     </g>
 
     <g transform="translate(0, 334)">
-      <rect width="586" height="36" rx="10" fill="#101014" stroke="#ffffff" stroke-opacity="0.07" stroke-width="1"/>
-      <rect x="10" y="8" width="58" height="20" rx="6" fill="#d4a574" fill-opacity="0.14"/>
-      <text x="39" y="21.5" text-anchor="middle" font-family="Consolas,Menlo,monospace" font-size="10" font-weight="700" fill="#e5b985">MOTTO</text>
-      <text x="82" y="22.5" font-family="Consolas,Menlo,monospace" font-size="13" font-weight="600" fill="#e4e4e7" letter-spacing="0.5">Code. Create. Innovate. Repeat.</text>
+      <rect width="586" height="36" rx="10" fill="#0f172a" stroke="#ffffff" stroke-opacity="0.08" stroke-width="1"/>
+      <rect x="10" y="8" width="58" height="20" rx="6" fill="#10b981" fill-opacity="0.18"/>
+      <text x="39" y="21.5" text-anchor="middle" font-family="Consolas,Menlo,monospace" font-size="10" font-weight="700" fill="#34d399">MOTTO</text>
+      <text x="82" y="22.5" font-family="Consolas,Menlo,monospace" font-size="13" font-weight="600" fill="#e2e8f0" letter-spacing="0.5">Code. Create. Innovate. Repeat.</text>
 
-      <g transform="translate(534, 10)" fill="#d4a574">
-        <rect x="0" y="6" width="2.5" height="10" rx="1.25" opacity="0.5"><animate attributeName="height" values="6;15;6" dur="1.4s" repeatCount="indefinite"/><animate attributeName="y" values="10;1;10" dur="1.4s" repeatCount="indefinite"/></rect>
-        <rect x="6" y="2" width="2.5" height="14" rx="1.25" opacity="0.85"><animate attributeName="height" values="14;5;14" dur="1.1s" repeatCount="indefinite"/><animate attributeName="y" values="2;11;2" dur="1.1s" repeatCount="indefinite"/></rect>
-        <rect x="12" y="8" width="2.5" height="8" rx="1.25" fill="#fafafa"><animate attributeName="height" values="8;16;8" dur="1.5s" repeatCount="indefinite"/><animate attributeName="y" values="8;0;8" dur="1.5s" repeatCount="indefinite"/></rect>
-        <rect x="18" y="4" width="2.5" height="12" rx="1.25" opacity="0.85"><animate attributeName="height" values="12;4;12" dur="1.2s" repeatCount="indefinite"/><animate attributeName="y" values="4;12;4" dur="1.2s" repeatCount="indefinite"/></rect>
-        <rect x="24" y="7" width="2.5" height="9" rx="1.25" opacity="0.5"><animate attributeName="height" values="9;14;9" dur="1.3s" repeatCount="indefinite"/><animate attributeName="y" values="7;2;7" dur="1.3s" repeatCount="indefinite"/></rect>
+      <g transform="translate(534, 10)" fill="url(#studioGrad)">
+        <rect x="0" y="6" width="2.8" height="10" rx="1.4" fill="#10b981"><animate attributeName="height" values="6;15;6" dur="1.4s" repeatCount="indefinite"/><animate attributeName="y" values="10;1;10" dur="1.4s" repeatCount="indefinite"/></rect>
+        <rect x="6" y="2" width="2.8" height="14" rx="1.4" fill="#34d399"><animate attributeName="height" values="14;5;14" dur="1.1s" repeatCount="indefinite"/><animate attributeName="y" values="2;11;2" dur="1.1s" repeatCount="indefinite"/></rect>
+        <rect x="12" y="8" width="2.8" height="8" rx="1.4" fill="#60a5fa"><animate attributeName="height" values="8;16;8" dur="1.5s" repeatCount="indefinite"/><animate attributeName="y" values="8;0;8" dur="1.5s" repeatCount="indefinite"/></rect>
+        <rect x="18" y="4" width="2.8" height="12" rx="1.4" fill="#fbbf24"><animate attributeName="height" values="12;4;12" dur="1.2s" repeatCount="indefinite"/><animate attributeName="y" values="4;12;4" dur="1.2s" repeatCount="indefinite"/></rect>
+        <rect x="24" y="7" width="2.8" height="9" rx="1.4" fill="#fb923c"><animate attributeName="height" values="9;14;9" dur="1.3s" repeatCount="indefinite"/><animate attributeName="y" values="7;2;7" dur="1.3s" repeatCount="indefinite"/></rect>
       </g>
     </g>
   </g>
 
-  <!-- ==================== RIGHT COLUMN: MATTE 3D KINETIC CORE ==================== -->
+  <!-- ==================== RIGHT COLUMN: REALISTIC 3D CRYSTAL CORE ==================== -->
   <g>
     <g fill="none">
-      <path id="c1" d="M 755,108 C 805,141 810,155 864,170" stroke="#ffffff" stroke-opacity="0.14" stroke-width="1" stroke-dasharray="3 4"/>
-      <path id="c2" d="M 1070,116 C 1026,146 1018,152 972,168" stroke="#ffffff" stroke-opacity="0.14" stroke-width="1" stroke-dasharray="3 4"/>
-      <path id="c3" d="M 1074,320 C 1028,294 1018,245 982,236" stroke="#ffffff" stroke-opacity="0.14" stroke-width="1" stroke-dasharray="3 4"/>
+      <path id="c1" d="M 755,108 C 805,141 810,155 864,170" stroke="#34d399" stroke-opacity="0.28" stroke-width="1.2" stroke-dasharray="3 4"/>
+      <path id="c2" d="M 1070,116 C 1026,146 1018,152 972,168" stroke="#60a5fa" stroke-opacity="0.28" stroke-width="1.2" stroke-dasharray="3 4"/>
+      <path id="c3" d="M 1074,320 C 1028,294 1018,245 982,236" stroke="#fbbf24" stroke-opacity="0.28" stroke-width="1.2" stroke-dasharray="3 4"/>
 
-      <circle r="2.4" fill="#e5b985">
-        <animateMotion dur="3.0s" repeatCount="indefinite"><mpath xlink:href="#c1"/></animateMotion>
+      <circle r="2.8" fill="#34d399">
+        <animateMotion dur="2.8s" repeatCount="indefinite"><mpath xlink:href="#c1"/></animateMotion>
       </circle>
-      <circle r="2.2" fill="#e4e4e7">
-        <animateMotion dur="3.5s" repeatCount="indefinite"><mpath xlink:href="#c2"/></animateMotion>
+      <circle r="2.8" fill="#60a5fa">
+        <animateMotion dur="3.3s" repeatCount="indefinite"><mpath xlink:href="#c2"/></animateMotion>
       </circle>
-      <circle r="2.4" fill="#e5b985">
-        <animateMotion dur="3.2s" repeatCount="indefinite"><mpath xlink:href="#c3"/></animateMotion>
+      <circle r="2.8" fill="#fbbf24">
+        <animateMotion dur="3.0s" repeatCount="indefinite"><mpath xlink:href="#c3"/></animateMotion>
       </circle>
     </g>
 
-    <!-- Matte Anodized Pedestal -->
+    <!-- Slate & Sapphire Pedestal -->
     <g>
-      <polygon points="748.26,300.0 918.0,398.0 918.0,410.0 748.26,312.0" fill="#16161b" stroke="#ffffff" stroke-opacity="0.12" stroke-width="1"/>
-      <polygon points="918.0,398.0 1087.74,300.0 1087.74,312.0 918.0,410.0" fill="#0c0c10" stroke="#ffffff" stroke-opacity="0.06" stroke-width="1"/>
-      <polygon points="918.0,202.0 1087.74,300.0 918.0,398.0 748.26,300.0" fill="#1b1b22" stroke="#ffffff" stroke-opacity="0.16" stroke-width="1"/>
-      <line x1="935.32" y1="217.5" x2="775.97" y2="309.5" stroke="#ffffff" stroke-opacity="0.06" stroke-width="0.9"/>
-      <line x1="900.68" y1="217.5" x2="1060.03" y2="309.5" stroke="#ffffff" stroke-opacity="0.06" stroke-width="0.9"/>
-      <line x1="956.11" y1="229.5" x2="796.76" y2="321.5" stroke="#ffffff" stroke-opacity="0.06" stroke-width="0.9"/>
-      <line x1="879.89" y1="229.5" x2="1039.24" y2="321.5" stroke="#ffffff" stroke-opacity="0.06" stroke-width="0.9"/>
-      <line x1="976.89" y1="241.5" x2="817.54" y2="333.5" stroke="#ffffff" stroke-opacity="0.06" stroke-width="0.9"/>
-      <line x1="859.11" y1="241.5" x2="1018.46" y2="333.5" stroke="#ffffff" stroke-opacity="0.06" stroke-width="0.9"/>
-      <line x1="997.67" y1="253.5" x2="838.33" y2="345.5" stroke="#ffffff" stroke-opacity="0.06" stroke-width="0.9"/>
-      <line x1="838.33" y1="253.5" x2="997.67" y2="345.5" stroke="#ffffff" stroke-opacity="0.06" stroke-width="0.9"/>
-      <line x1="1018.46" y1="265.5" x2="859.11" y2="357.5" stroke="#ffffff" stroke-opacity="0.06" stroke-width="0.9"/>
-      <line x1="817.54" y1="265.5" x2="976.89" y2="357.5" stroke="#ffffff" stroke-opacity="0.06" stroke-width="0.9"/>
-      <line x1="1039.24" y1="277.5" x2="879.89" y2="369.5" stroke="#ffffff" stroke-opacity="0.06" stroke-width="0.9"/>
-      <line x1="796.76" y1="277.5" x2="956.11" y2="369.5" stroke="#ffffff" stroke-opacity="0.06" stroke-width="0.9"/>
-      <line x1="1060.03" y1="289.5" x2="900.68" y2="381.5" stroke="#ffffff" stroke-opacity="0.06" stroke-width="0.9"/>
-      <line x1="775.97" y1="289.5" x2="935.32" y2="381.5" stroke="#ffffff" stroke-opacity="0.06" stroke-width="0.9"/>
+      <polygon points="748.26,300.0 918.0,398.0 918.0,410.0 748.26,312.0" fill="#1e293b" stroke="#60a5fa" stroke-opacity="0.25" stroke-width="1"/>
+      <polygon points="918.0,398.0 1087.74,300.0 1087.74,312.0 918.0,410.0" fill="#0f172a" stroke="#3b82f6" stroke-opacity="0.16" stroke-width="1"/>
+      <polygon points="918.0,202.0 1087.74,300.0 918.0,398.0 748.26,300.0" fill="#1e293b" stroke="#60a5fa" stroke-opacity="0.32" stroke-width="1"/>
+      <line x1="935.32" y1="217.5" x2="775.97" y2="309.5" stroke="#60a5fa" stroke-opacity="0.12" stroke-width="0.9"/>
+      <line x1="900.68" y1="217.5" x2="1060.03" y2="309.5" stroke="#60a5fa" stroke-opacity="0.12" stroke-width="0.9"/>
+      <line x1="956.11" y1="229.5" x2="796.76" y2="321.5" stroke="#60a5fa" stroke-opacity="0.12" stroke-width="0.9"/>
+      <line x1="879.89" y1="229.5" x2="1039.24" y2="321.5" stroke="#60a5fa" stroke-opacity="0.12" stroke-width="0.9"/>
+      <line x1="976.89" y1="241.5" x2="817.54" y2="333.5" stroke="#60a5fa" stroke-opacity="0.12" stroke-width="0.9"/>
+      <line x1="859.11" y1="241.5" x2="1018.46" y2="333.5" stroke="#60a5fa" stroke-opacity="0.12" stroke-width="0.9"/>
+      <line x1="997.67" y1="253.5" x2="838.33" y2="345.5" stroke="#60a5fa" stroke-opacity="0.12" stroke-width="0.9"/>
+      <line x1="838.33" y1="253.5" x2="997.67" y2="345.5" stroke="#60a5fa" stroke-opacity="0.12" stroke-width="0.9"/>
+      <line x1="1018.46" y1="265.5" x2="859.11" y2="357.5" stroke="#60a5fa" stroke-opacity="0.12" stroke-width="0.9"/>
+      <line x1="817.54" y1="265.5" x2="976.89" y2="357.5" stroke="#60a5fa" stroke-opacity="0.12" stroke-width="0.9"/>
+      <line x1="1039.24" y1="277.5" x2="879.89" y2="369.5" stroke="#60a5fa" stroke-opacity="0.12" stroke-width="0.9"/>
+      <line x1="796.76" y1="277.5" x2="956.11" y2="369.5" stroke="#60a5fa" stroke-opacity="0.12" stroke-width="0.9"/>
+      <line x1="1060.03" y1="289.5" x2="900.68" y2="381.5" stroke="#60a5fa" stroke-opacity="0.12" stroke-width="0.9"/>
+      <line x1="775.97" y1="289.5" x2="935.32" y2="381.5" stroke="#60a5fa" stroke-opacity="0.12" stroke-width="0.9"/>
 
-      <polygon points="789.83,290.0 918.0,364.0 918.0,373.0 789.83,299.0" fill="#1e1e25" stroke="#ffffff" stroke-opacity="0.16" stroke-width="1"/>
-      <polygon points="918.0,364.0 1046.17,290.0 1046.17,299.0 918.0,373.0" fill="#101015" stroke="#ffffff" stroke-opacity="0.08" stroke-width="1"/>
-      <polygon points="918.0,216.0 1046.17,290.0 918.0,364.0 789.83,290.0" fill="#26262f" stroke="#d4a574" stroke-opacity="0.45" stroke-width="1.1"/>
+      <polygon points="789.83,290.0 918.0,364.0 918.0,373.0 789.83,299.0" fill="#263449" stroke="#34d399" stroke-opacity="0.35" stroke-width="1"/>
+      <polygon points="918.0,364.0 1046.17,290.0 1046.17,299.0 918.0,373.0" fill="#151f32" stroke="#10b981" stroke-opacity="0.2" stroke-width="1"/>
+      <polygon points="918.0,216.0 1046.17,290.0 918.0,364.0 789.83,290.0" fill="#293850" stroke="#fbbf24" stroke-opacity="0.48" stroke-width="1.1"/>
 
-      <!-- Soft Realistic Contact Shadow -->
-      <ellipse cx="918" cy="290" rx="52" ry="20" fill="#000000" opacity="0.65" filter="url(#softShadow)">
+      <ellipse cx="918" cy="290" rx="52" ry="20" fill="#020617" opacity="0.72" filter="url(#softShadow)">
         <animate attributeName="rx" values="54;40;54" dur="5.6s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1"/>
       </ellipse>
     </g>
 
-    <!-- Back Halves of Precision 3D Gyroscope Rings -->
+    <!-- Back Halves of Dual Gyroscope Rings -->
     <g fill="none">
       <path id="orb1Path" d="M 1075.88,133.7 A 166,48 -18 0 1 760.12,236.3 A 166,48 -18 0 1 1075.88,133.7 Z" stroke="none"/>
       <path id="orb2Path" d="M 1057.08,241.19 A 150,42 22 0 1 778.92,128.81 A 150,42 22 0 1 1057.08,241.19 Z" stroke="none"/>
-      <path d="M 760.12,236.3 A 166,48 -18 0 1 1075.88,133.7" stroke="#ffffff" stroke-opacity="0.13" stroke-width="1.1" stroke-dasharray="4 5"/>
-      <path d="M 778.92,128.81 A 150,42 22 0 1 1057.08,241.19" stroke="#d4a574" stroke-opacity="0.18" stroke-width="1.1"/>
+      <path d="M 760.12,236.3 A 166,48 -18 0 1 1075.88,133.7" stroke="#60a5fa" stroke-opacity="0.22" stroke-width="1.2" stroke-dasharray="4 5"/>
+      <path d="M 778.92,128.81 A 150,42 22 0 1 1057.08,241.19" stroke="#fbbf24" stroke-opacity="0.22" stroke-width="1.2"/>
     </g>
 
-    <!-- Levitating 3D Smoked-Glass Cube + Warm Champagne Octahedron Core -->
+    <!-- Levitating 3D Glass Cube + Multi-Faceted Crystal Core -->
     <g>
       <animateTransform attributeName="transform" type="translate" values="0,0; 0,-12; 0,0" dur="5.6s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1"/>
 
-      <line x1="918.0" y1="128.0" x2="968.23" y2="157.0" stroke="#d4a574" stroke-opacity="0.30" stroke-width="0.9" stroke-dasharray="3 3"/>
-      <line x1="968.23" y1="157.0" x2="918.0" y2="186.0" stroke="#d4a574" stroke-opacity="0.30" stroke-width="0.9" stroke-dasharray="3 3"/>
-      <line x1="918.0" y1="186.0" x2="867.77" y2="157.0" stroke="#d4a574" stroke-opacity="0.30" stroke-width="0.9" stroke-dasharray="3 3"/>
-      <line x1="867.77" y1="157.0" x2="918.0" y2="128.0" stroke="#d4a574" stroke-opacity="0.30" stroke-width="0.9" stroke-dasharray="3 3"/>
-      <line x1="867.77" y1="157.0" x2="867.77" y2="215.0" stroke="#d4a574" stroke-opacity="0.30" stroke-width="0.9" stroke-dasharray="3 3"/>
-      <line x1="918.0" y1="186.0" x2="918.0" y2="244.0" stroke="#d4a574" stroke-opacity="0.30" stroke-width="0.9" stroke-dasharray="3 3"/>
-      <line x1="968.23" y1="157.0" x2="968.23" y2="215.0" stroke="#d4a574" stroke-opacity="0.30" stroke-width="0.9" stroke-dasharray="3 3"/>
-      <line x1="867.77" y1="215.0" x2="918.0" y2="244.0" stroke="#d4a574" stroke-opacity="0.30" stroke-width="0.9" stroke-dasharray="3 3"/>
-      <line x1="918.0" y1="244.0" x2="968.23" y2="215.0" stroke="#d4a574" stroke-opacity="0.30" stroke-width="0.9" stroke-dasharray="3 3"/>
+      <line x1="918.0" y1="128.0" x2="968.23" y2="157.0" stroke="#fbbf24" stroke-opacity="0.32" stroke-width="0.9" stroke-dasharray="3 3"/>
+      <line x1="968.23" y1="157.0" x2="918.0" y2="186.0" stroke="#fbbf24" stroke-opacity="0.32" stroke-width="0.9" stroke-dasharray="3 3"/>
+      <line x1="918.0" y1="186.0" x2="867.77" y2="157.0" stroke="#fbbf24" stroke-opacity="0.32" stroke-width="0.9" stroke-dasharray="3 3"/>
+      <line x1="867.77" y1="157.0" x2="918.0" y2="128.0" stroke="#fbbf24" stroke-opacity="0.32" stroke-width="0.9" stroke-dasharray="3 3"/>
+      <line x1="867.77" y1="157.0" x2="867.77" y2="215.0" stroke="#fbbf24" stroke-opacity="0.32" stroke-width="0.9" stroke-dasharray="3 3"/>
+      <line x1="918.0" y1="186.0" x2="918.0" y2="244.0" stroke="#fbbf24" stroke-opacity="0.32" stroke-width="0.9" stroke-dasharray="3 3"/>
+      <line x1="968.23" y1="157.0" x2="968.23" y2="215.0" stroke="#fbbf24" stroke-opacity="0.32" stroke-width="0.9" stroke-dasharray="3 3"/>
+      <line x1="867.77" y1="215.0" x2="918.0" y2="244.0" stroke="#fbbf24" stroke-opacity="0.32" stroke-width="0.9" stroke-dasharray="3 3"/>
+      <line x1="918.0" y1="244.0" x2="968.23" y2="215.0" stroke="#fbbf24" stroke-opacity="0.32" stroke-width="0.9" stroke-dasharray="3 3"/>
 
       <g>
         <animateTransform attributeName="transform" type="translate" values="0,3; 0,-4; 0,3" dur="3.8s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1"/>
         <circle cx="918" cy="185" r="34" fill="url(#coreWarm)" opacity="0.75">
           <animate attributeName="r" values="30;38;30" dur="3.6s" repeatCount="indefinite"/>
         </circle>
-        <polygon points="918.0,154.0 937.05,196.0 898.95,196.0" fill="#e5b985" fill-opacity="0.90" stroke="#fafaf9" stroke-opacity="0.45" stroke-width="0.7"/>
-        <polygon points="918.0,154.0 898.95,196.0 898.95,174.0" fill="#d4a574" fill-opacity="0.72" stroke="#fafaf9" stroke-opacity="0.45" stroke-width="0.7"/>
-        <polygon points="918.0,154.0 937.05,174.0 937.05,196.0" fill="#f5f5f4" fill-opacity="0.60" stroke="#fafaf9" stroke-opacity="0.45" stroke-width="0.7"/>
-        <polygon points="918.0,216.0 898.95,196.0 937.05,196.0" fill="#9a6e42" fill-opacity="0.82" stroke="#fafaf9" stroke-opacity="0.45" stroke-width="0.7"/>
-        <polygon points="918.0,216.0 898.95,174.0 898.95,196.0" fill="#715030" fill-opacity="0.75" stroke="#fafaf9" stroke-opacity="0.45" stroke-width="0.7"/>
+        <polygon points="918.0,154.0 937.05,196.0 898.95,196.0" fill="#34d399" fill-opacity="0.92" stroke="#f8fafc" stroke-opacity="0.5" stroke-width="0.8"/>
+        <polygon points="918.0,154.0 898.95,196.0 898.95,174.0" fill="#3b82f6" fill-opacity="0.80" stroke="#f8fafc" stroke-opacity="0.5" stroke-width="0.8"/>
+        <polygon points="918.0,154.0 937.05,174.0 937.05,196.0" fill="#fbbf24" fill-opacity="0.75" stroke="#f8fafc" stroke-opacity="0.5" stroke-width="0.8"/>
+        <polygon points="918.0,216.0 898.95,196.0 937.05,196.0" fill="#059669" fill-opacity="0.86" stroke="#f8fafc" stroke-opacity="0.5" stroke-width="0.8"/>
+        <polygon points="918.0,216.0 898.95,174.0 898.95,196.0" fill="#1d4ed8" fill-opacity="0.80" stroke="#f8fafc" stroke-opacity="0.5" stroke-width="0.8"/>
       </g>
 
       <polygon points="829.67,134.0 918.0,185.0 918.0,287.0 829.67,236.0" fill="url(#glassLeft)"/>
       <polygon points="918.0,185.0 1006.33,134.0 1006.33,236.0 918.0,287.0" fill="url(#glassRight)"/>
       <polygon points="918.0,83.0 1006.33,134.0 918.0,185.0 829.67,134.0" fill="url(#glassTop)"/>
 
-      <line x1="918.0" y1="83.0" x2="1006.33" y2="134.0" stroke="#e4e4e7" stroke-opacity="0.34" stroke-width="1.2" stroke-linecap="round"/>
-      <line x1="1006.33" y1="134.0" x2="918.0" y2="185.0" stroke="#e4e4e7" stroke-opacity="0.34" stroke-width="1.2" stroke-linecap="round"/>
-      <line x1="918.0" y1="185.0" x2="829.67" y2="134.0" stroke="#e4e4e7" stroke-opacity="0.34" stroke-width="1.2" stroke-linecap="round"/>
-      <line x1="829.67" y1="134.0" x2="918.0" y2="83.0" stroke="#e4e4e7" stroke-opacity="0.34" stroke-width="1.2" stroke-linecap="round"/>
-      <line x1="829.67" y1="134.0" x2="829.67" y2="236.0" stroke="#e4e4e7" stroke-opacity="0.34" stroke-width="1.2" stroke-linecap="round"/>
-      <line x1="918.0" y1="185.0" x2="918.0" y2="287.0" stroke="#e4e4e7" stroke-opacity="0.34" stroke-width="1.2" stroke-linecap="round"/>
-      <line x1="1006.33" y1="134.0" x2="1006.33" y2="236.0" stroke="#e4e4e7" stroke-opacity="0.34" stroke-width="1.2" stroke-linecap="round"/>
-      <line x1="829.67" y1="236.0" x2="918.0" y2="287.0" stroke="#e4e4e7" stroke-opacity="0.34" stroke-width="1.2" stroke-linecap="round"/>
-      <line x1="918.0" y1="287.0" x2="1006.33" y2="236.0" stroke="#e4e4e7" stroke-opacity="0.34" stroke-width="1.2" stroke-linecap="round"/>
+      <line x1="918.0" y1="83.0" x2="1006.33" y2="134.0" stroke="#93c5fd" stroke-opacity="0.45" stroke-width="1.2" stroke-linecap="round"/>
+      <line x1="1006.33" y1="134.0" x2="918.0" y2="185.0" stroke="#93c5fd" stroke-opacity="0.45" stroke-width="1.2" stroke-linecap="round"/>
+      <line x1="918.0" y1="185.0" x2="829.67" y2="134.0" stroke="#93c5fd" stroke-opacity="0.45" stroke-width="1.2" stroke-linecap="round"/>
+      <line x1="829.67" y1="134.0" x2="918.0" y2="83.0" stroke="#93c5fd" stroke-opacity="0.45" stroke-width="1.2" stroke-linecap="round"/>
+      <line x1="829.67" y1="134.0" x2="829.67" y2="236.0" stroke="#93c5fd" stroke-opacity="0.45" stroke-width="1.2" stroke-linecap="round"/>
+      <line x1="918.0" y1="185.0" x2="918.0" y2="287.0" stroke="#93c5fd" stroke-opacity="0.45" stroke-width="1.2" stroke-linecap="round"/>
+      <line x1="1006.33" y1="134.0" x2="1006.33" y2="236.0" stroke="#93c5fd" stroke-opacity="0.45" stroke-width="1.2" stroke-linecap="round"/>
+      <line x1="829.67" y1="236.0" x2="918.0" y2="287.0" stroke="#93c5fd" stroke-opacity="0.45" stroke-width="1.2" stroke-linecap="round"/>
+      <line x1="918.0" y1="287.0" x2="1006.33" y2="236.0" stroke="#93c5fd" stroke-opacity="0.45" stroke-width="1.2" stroke-linecap="round"/>
 
-      <circle cx="918.0" cy="185.0" r="2.2" fill="#fafafa" opacity="0.85"/>
+      <circle cx="918.0" cy="185.0" r="2.4" fill="#f8fafc" opacity="0.9"/>
     </g>
 
     <!-- Front Halves of Gyroscope Rings -->
     <g fill="none">
-      <path d="M 1075.88,133.7 A 166,48 -18 0 1 760.12,236.3" stroke="#e4e4e7" stroke-opacity="0.48" stroke-width="1.3"/>
-      <path d="M 1057.08,241.19 A 150,42 22 0 1 778.92,128.81" stroke="#d4a574" stroke-opacity="0.62" stroke-width="1.4"/>
+      <path d="M 1075.88,133.7 A 166,48 -18 0 1 760.12,236.3" stroke="#60a5fa" stroke-opacity="0.65" stroke-width="1.5"/>
+      <path d="M 1057.08,241.19 A 150,42 22 0 1 778.92,128.81" stroke="#fbbf24" stroke-opacity="0.72" stroke-width="1.5"/>
     </g>
 
-    <circle r="3.4" fill="#e5b985">
-      <animateMotion dur="6.5s" repeatCount="indefinite"><mpath xlink:href="#orb1Path"/></animateMotion>
+    <circle r="3.6" fill="#34d399">
+      <animateMotion dur="6.2s" repeatCount="indefinite"><mpath xlink:href="#orb1Path"/></animateMotion>
     </circle>
-    <circle r="2.6" fill="#fafafa">
-      <animateMotion dur="6.5s" begin="-3.25s" repeatCount="indefinite"><mpath xlink:href="#orb1Path"/></animateMotion>
+    <circle r="2.8" fill="#f8fafc">
+      <animateMotion dur="6.2s" begin="-3.1s" repeatCount="indefinite"><mpath xlink:href="#orb1Path"/></animateMotion>
     </circle>
-    <circle r="3" fill="#d4a574">
-      <animateMotion dur="7.8s" repeatCount="indefinite"><mpath xlink:href="#orb2Path"/></animateMotion>
+    <circle r="3.4" fill="#fbbf24">
+      <animateMotion dur="7.5s" repeatCount="indefinite"><mpath xlink:href="#orb2Path"/></animateMotion>
     </circle>
 
     <g>
       <animateTransform attributeName="transform" type="translate" values="0,0; 0,-7; 0,0" dur="5.8s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1"/>
-      <polygon points="679.57,78.0 743.66,115.0 743.66,128.0 679.57,91.0" fill="#16161b" stroke="#ffffff" stroke-opacity="0.14" stroke-width="0.9"/>
-      <polygon points="743.66,115.0 790.43,88.0 790.43,101.0 743.66,128.0" fill="#0c0c10" stroke="#ffffff" stroke-opacity="0.08" stroke-width="0.9"/>
-      <polygon points="726.34,51.0 790.43,88.0 743.66,115.0 679.57,78.0" fill="#1f1f26" stroke="#d4a574" stroke-opacity="0.55" stroke-width="1.1"/>
+      <polygon points="679.57,78.0 743.66,115.0 743.66,128.0 679.57,91.0" fill="#064e3b" stroke="#34d399" stroke-opacity="0.4" stroke-width="0.9"/>
+      <polygon points="743.66,115.0 790.43,88.0 790.43,101.0 743.66,128.0" fill="#022c22" stroke="#34d399" stroke-opacity="0.25" stroke-width="0.9"/>
+      <polygon points="726.34,51.0 790.43,88.0 743.66,115.0 679.57,78.0" fill="#1e293b" stroke="#34d399" stroke-opacity="0.75" stroke-width="1.2"/>
       <g transform="translate(735, 83) rotate(-30) skewX(30) scale(0.92, 0.8)">
-        <text x="0" y="-2" text-anchor="middle" font-family="Segoe UI,system-ui,sans-serif" font-size="11" font-weight="700" fill="#fafafa" letter-spacing="0.8">LLMs / AI</text>
-        <text x="0" y="11" text-anchor="middle" font-family="Consolas,Menlo,monospace" font-size="8.2" font-weight="600" fill="#d4a574">GPT · GEMINI</text>
+        <text x="0" y="-2" text-anchor="middle" font-family="Segoe UI,system-ui,sans-serif" font-size="11" font-weight="700" fill="#f8fafc" letter-spacing="0.8">LLMs / AI</text>
+        <text x="0" y="11" text-anchor="middle" font-family="Consolas,Menlo,monospace" font-size="8.2" font-weight="700" fill="#34d399">GPT · GEMINI</text>
       </g>
     </g>
     <g>
       <animateTransform attributeName="transform" type="translate" values="0,0; 0,-8; 0,0" dur="6.4s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1"/>
-      <polygon points="1038.57,86.0 1102.66,123.0 1102.66,136.0 1038.57,99.0" fill="#16161b" stroke="#ffffff" stroke-opacity="0.14" stroke-width="0.9"/>
-      <polygon points="1102.66,123.0 1149.43,96.0 1149.43,109.0 1102.66,136.0" fill="#0c0c10" stroke="#ffffff" stroke-opacity="0.08" stroke-width="0.9"/>
-      <polygon points="1085.34,59.0 1149.43,96.0 1102.66,123.0 1038.57,86.0" fill="#1f1f26" stroke="#e4e4e7" stroke-opacity="0.55" stroke-width="1.1"/>
+      <polygon points="1038.57,86.0 1102.66,123.0 1102.66,136.0 1038.57,99.0" fill="#1e3a8a" stroke="#60a5fa" stroke-opacity="0.4" stroke-width="0.9"/>
+      <polygon points="1102.66,123.0 1149.43,96.0 1149.43,109.0 1102.66,136.0" fill="#172554" stroke="#60a5fa" stroke-opacity="0.25" stroke-width="0.9"/>
+      <polygon points="1085.34,59.0 1149.43,96.0 1102.66,123.0 1038.57,86.0" fill="#1e293b" stroke="#60a5fa" stroke-opacity="0.75" stroke-width="1.2"/>
       <g transform="translate(1094, 91) rotate(-30) skewX(30) scale(0.92, 0.8)">
-        <text x="0" y="-2" text-anchor="middle" font-family="Segoe UI,system-ui,sans-serif" font-size="11" font-weight="700" fill="#fafafa" letter-spacing="0.8">DATA &amp; ML</text>
-        <text x="0" y="11" text-anchor="middle" font-family="Consolas,Menlo,monospace" font-size="8.2" font-weight="600" fill="#e4e4e7">PYTHON · BI</text>
+        <text x="0" y="-2" text-anchor="middle" font-family="Segoe UI,system-ui,sans-serif" font-size="11" font-weight="700" fill="#f8fafc" letter-spacing="0.8">DATA &amp; ML</text>
+        <text x="0" y="11" text-anchor="middle" font-family="Consolas,Menlo,monospace" font-size="8.2" font-weight="700" fill="#60a5fa">PYTHON · BI</text>
       </g>
     </g>
     <g>
       <animateTransform attributeName="transform" type="translate" values="0,0; 0,-6; 0,0" dur="5.2s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1"/>
-      <polygon points="1044.57,308.0 1108.66,345.0 1108.66,358.0 1044.57,321.0" fill="#16161b" stroke="#ffffff" stroke-opacity="0.14" stroke-width="0.9"/>
-      <polygon points="1108.66,345.0 1155.43,318.0 1155.43,331.0 1108.66,358.0" fill="#0c0c10" stroke="#ffffff" stroke-opacity="0.08" stroke-width="0.9"/>
-      <polygon points="1091.34,281.0 1155.43,318.0 1108.66,345.0 1044.57,308.0" fill="#1f1f26" stroke="#d4a574" stroke-opacity="0.55" stroke-width="1.1"/>
+      <polygon points="1044.57,308.0 1108.66,345.0 1108.66,358.0 1044.57,321.0" fill="#78350f" stroke="#fbbf24" stroke-opacity="0.4" stroke-width="0.9"/>
+      <polygon points="1108.66,345.0 1155.43,318.0 1155.43,331.0 1108.66,358.0" fill="#451a03" stroke="#fbbf24" stroke-opacity="0.25" stroke-width="0.9"/>
+      <polygon points="1091.34,281.0 1155.43,318.0 1108.66,345.0 1044.57,308.0" fill="#1e293b" stroke="#fbbf24" stroke-opacity="0.75" stroke-width="1.2"/>
       <g transform="translate(1100, 313) rotate(-30) skewX(30) scale(0.92, 0.8)">
-        <text x="0" y="-2" text-anchor="middle" font-family="Segoe UI,system-ui,sans-serif" font-size="11" font-weight="700" fill="#fafafa" letter-spacing="0.8">AUTOMATE</text>
-        <text x="0" y="11" text-anchor="middle" font-family="Consolas,Menlo,monospace" font-size="8.2" font-weight="600" fill="#d4a574">N8N · VOICE</text>
+        <text x="0" y="-2" text-anchor="middle" font-family="Segoe UI,system-ui,sans-serif" font-size="11" font-weight="700" fill="#f8fafc" letter-spacing="0.8">AUTOMATE</text>
+        <text x="0" y="11" text-anchor="middle" font-family="Consolas,Menlo,monospace" font-size="8.2" font-weight="700" fill="#fbbf24">N8N · VOICE</text>
       </g>
     </g>
   </g>

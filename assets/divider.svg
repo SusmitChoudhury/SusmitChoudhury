@@ -1,16 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 24" width="1200" height="24">
   <defs>
     <linearGradient id="divLine" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#27272a" stop-opacity="0"/>
-      <stop offset="25%" stop-color="#3f3f46" stop-opacity="0.8"/>
-      <stop offset="50%" stop-color="#d4a574" stop-opacity="0.65"/>
-      <stop offset="75%" stop-color="#3f3f46" stop-opacity="0.8"/>
-      <stop offset="100%" stop-color="#27272a" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#1e293b" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#3b82f6" stop-opacity="0.65"/>
+      <stop offset="50%" stop-color="#10b981" stop-opacity="0.8"/>
+      <stop offset="75%" stop-color="#f59e0b" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#1e293b" stop-opacity="0"/>
     </linearGradient>
   </defs>
-  <rect x="80" y="11.5" width="1040" height="1" fill="url(#divLine)"/>
-  <circle cy="12" r="2.8" fill="#e5b985">
-    <animate attributeName="cx" values="140;1060;140" dur="8s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1"/>
+  <rect x="80" y="11.5" width="1040" height="1.2" fill="url(#divLine)"/>
+  <circle cy="12" r="3" fill="#34d399">
+    <animate attributeName="cx" values="140;1060;140" dur="7.5s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1"/>
   </circle>
-  <polygon points="600,7 605,12 600,17 595,12" fill="#18181b" stroke="#d4a574" stroke-width="1"/>
+  <polygon points="600,6.5 605.5,12 600,17.5 594.5,12" fill="#0f172a" stroke="#fbbf24" stroke-width="1.2"/>
 </svg>

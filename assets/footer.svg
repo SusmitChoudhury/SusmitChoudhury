@@ -1,26 +1,27 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" width="1200" height="120" preserveAspectRatio="none">
   <defs>
     <linearGradient id="ftBack" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#18181b" stop-opacity="0.3"/>
-      <stop offset="50%" stop-color="#27272a" stop-opacity="0.55"/>
-      <stop offset="100%" stop-color="#18181b" stop-opacity="0.3"/>
+      <stop offset="0%" stop-color="#1e3a8a" stop-opacity="0.32"/>
+      <stop offset="50%" stop-color="#065f46" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#92400e" stop-opacity="0.28"/>
     </linearGradient>
     <linearGradient id="ftFront" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#09090b" stop-opacity="0.8"/>
-      <stop offset="50%" stop-color="#18181b" stop-opacity="0.9"/>
-      <stop offset="100%" stop-color="#09090b" stop-opacity="0.8"/>
+      <stop offset="0%" stop-color="#0f172a" stop-opacity="0.88"/>
+      <stop offset="50%" stop-color="#131c2e" stop-opacity="0.94"/>
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0.88"/>
     </linearGradient>
     <linearGradient id="ftCrest" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#d4a574" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#d4a574" stop-opacity="0.55"/>
-      <stop offset="100%" stop-color="#d4a574" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#3b82f6" stop-opacity="0"/>
+      <stop offset="35%" stop-color="#10b981" stop-opacity="0.7"/>
+      <stop offset="65%" stop-color="#fbbf24" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#f97316" stop-opacity="0"/>
     </linearGradient>
   </defs>
   <path d="M0,56 C240,18 480,96 720,56 C960,18 1080,82 1200,52 L1200,120 L0,120 Z" fill="url(#ftBack)">
     <animate attributeName="d" dur="10s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1"
       values="M0,56 C240,18 480,96 720,56 C960,18 1080,82 1200,52 L1200,120 L0,120 Z;M0,52 C240,92 480,22 720,60 C960,94 1080,26 1200,58 L1200,120 L0,120 Z;M0,56 C240,18 480,96 720,56 C960,18 1080,82 1200,52 L1200,120 L0,120 Z"/>
   </path>
-  <path d="M0,74 C280,42 520,108 760,72 C980,40 1100,98 1200,72" fill="none" stroke="url(#ftCrest)" stroke-width="1.2">
+  <path d="M0,74 C280,42 520,108 760,72 C980,40 1100,98 1200,72" fill="none" stroke="url(#ftCrest)" stroke-width="1.4">
     <animate attributeName="d" dur="8s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1"
       values="M0,74 C280,42 520,108 760,72 C980,40 1100,98 1200,72;M0,70 C280,104 520,42 760,78 C980,106 1100,48 1200,76;M0,74 C280,42 520,108 760,72 C980,40 1100,98 1200,72"/>
   </path>
