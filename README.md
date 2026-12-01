@@ -25,23 +25,13 @@
 
 ## 👨‍💻 About Me
 
-<img align="right" width="320" alt="Developer" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" />
+<div align="center">
+  <img src="assets/about.svg" alt="About Susmit Choudhury — Founder @ EdgeLab, Full Stack & AI/ML Engineer" width="100%" />
+</div>
 
-```python
-class Susmit:
-    name     = "Susmit Choudhury"
-    roles    = ["Founder @ EdgeLab", "Full Stack Developer", "AI/ML Student"]
-    studying = "B.Tech CSE (Data Science & AI-ML) @ Lovely Professional University"
-    based_in = "Punjab, India 🇮🇳"
-    builds   = ["Business websites", "Real-time systems", "AI-powered apps"]
-    learning = ["LLMs & Generative AI", "Next.js + TypeScript", "FastAPI", "DSA"]
-    goal     = "Become an elite AI Engineer & Full Stack Developer"
-    motto    = "Code. Create. Innovate. Repeat."
-```
+<br/>
 
 I build things that sit between **engineering and design**: fast, visually striking products backed by real-time infrastructure and a bit of AI. Alongside my degree, I run **EdgeLab**, a digital agency that helps businesses get online, get noticed and get customers.
-
-<br clear="right"/>
 
 <img src="assets/divider.svg" width="100%" />
 

@@ -1,0 +1,402 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 440" width="1200" height="440">
+  <defs>
+    <!-- Canvas & Surface Gradients -->
+    <linearGradient id="canvasBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#060913"/>
+      <stop offset="55%" stop-color="#0b1121"/>
+      <stop offset="100%" stop-color="#130b26"/>
+    </linearGradient>
+
+    <linearGradient id="borderGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#00f7ff" stop-opacity="0.45"/>
+      <stop offset="45%" stop-color="#a78bfa" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#ff5ecb" stop-opacity="0.45"/>
+    </linearGradient>
+
+    <linearGradient id="titleGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#00f7ff"/>
+      <stop offset="50%" stop-color="#a78bfa"/>
+      <stop offset="100%" stop-color="#ff5ecb"/>
+    </linearGradient>
+
+    <linearGradient id="edgeGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#00f7ff"/>
+      <stop offset="55%" stop-color="#a78bfa"/>
+      <stop offset="100%" stop-color="#ff5ecb"/>
+    </linearGradient>
+
+    <linearGradient id="cubeTop" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#00f7ff" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#a78bfa" stop-opacity="0.14"/>
+    </linearGradient>
+    <linearGradient id="cubeLeft" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0ea5e9" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#091224" stop-opacity="0.65"/>
+    </linearGradient>
+    <linearGradient id="cubeRight" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#7c3aed" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#140928" stop-opacity="0.72"/>
+    </linearGradient>
+
+    <linearGradient id="pedTop" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#111b33"/>
+      <stop offset="100%" stop-color="#0b1224"/>
+    </linearGradient>
+
+    <linearGradient id="sheenGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="beamUp" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0%" stop-color="#00f7ff" stop-opacity="0.22"/>
+      <stop offset="60%" stop-color="#a78bfa" stop-opacity="0.07"/>
+      <stop offset="100%" stop-color="#00f7ff" stop-opacity="0"/>
+    </linearGradient>
+
+    <radialGradient id="spotCyan" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#00f7ff" stop-opacity="0.24"/>
+      <stop offset="60%" stop-color="#00f7ff" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#00f7ff" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="spotViolet" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#a78bfa" stop-opacity="0.24"/>
+      <stop offset="65%" stop-color="#ff5ecb" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#ff5ecb" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="coreGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.95"/>
+      <stop offset="35%" stop-color="#00f7ff" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#7c3aed" stop-opacity="0"/>
+    </radialGradient>
+
+    <pattern id="microDots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#94a3b8" fill-opacity="0.14"/>
+    </pattern>
+
+    <filter id="softGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <filter id="strongGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="9" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <clipPath id="cardClip">
+      <rect width="1200" height="440" rx="20"/>
+    </clipPath>
+  </defs>
+
+  <!-- Main Backdrop -->
+  <g clip-path="url(#cardClip)">
+    <rect width="1200" height="440" rx="20" fill="url(#canvasBg)"/>
+    <rect width="1200" height="440" rx="20" fill="url(#microDots)"/>
+
+    <!-- Ambient Volumetric Spotlights -->
+    <ellipse cx="918" cy="215" rx="280" ry="200" fill="url(#spotViolet)">
+      <animate attributeName="rx" values="270;305;270" dur="8s" repeatCount="indefinite"/>
+    </ellipse>
+    <ellipse cx="918" cy="340" rx="230" ry="95" fill="url(#spotCyan)">
+      <animate attributeName="opacity" values="0.7;1;0.7" dur="5s" repeatCount="indefinite"/>
+    </ellipse>
+    <ellipse cx="180" cy="70" rx="240" ry="130" fill="url(#spotCyan)" opacity="0.45"/>
+
+    <!-- Subtle Glass Sheen Sweep Across Card -->
+    <rect x="-320" y="0" width="260" height="440" fill="url(#sheenGrad)" transform="skewX(-18)">
+      <animate attributeName="x" values="-320;1550" dur="8.5s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <!-- Outer Precision Border -->
+  <rect x="0.75" y="0.75" width="1198.5" height="438.5" rx="20" fill="none" stroke="url(#borderGrad)" stroke-width="1.5"/>
+
+  <!-- Architectural Corner Reticles -->
+  <g stroke="#00f7ff" stroke-opacity="0.45" stroke-width="1.2">
+    <path d="M 18,28 L 18,18 L 28,18" fill="none"/>
+    <path d="M 1172,18 L 1182,18 L 1182,28" fill="none"/>
+    <path d="M 18,412 L 18,422 L 28,422" fill="none"/>
+    <path d="M 1172,422 L 1182,422 L 1182,412" fill="none"/>
+  </g>
+
+  <!-- ==================== LEFT COLUMN: EDITORIAL DOSSIER ==================== -->
+  <g transform="translate(46, 36)">
+    <!-- Status Pill -->
+    <rect x="0" y="0" width="248" height="28" rx="14" fill="#0f172a" stroke="#00f7ff" stroke-opacity="0.35" stroke-width="1"/>
+    <circle cx="16" cy="14" r="4" fill="#00f7ff" filter="url(#softGlow)">
+      <animate attributeName="opacity" values="1;0.35;1" dur="2s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="16" cy="14" r="4" fill="none" stroke="#00f7ff" stroke-width="1">
+      <animate attributeName="r" values="4;10" dur="2s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.8;0" dur="2s" repeatCount="indefinite"/>
+    </circle>
+    <text x="29" y="18" font-family="Consolas,Menlo,monospace" font-size="11" font-weight="600" fill="#cbd5e1" letter-spacing="1.2">PUNJAB, INDIA · BUILDING</text>
+
+    <text x="586" y="18" text-anchor="end" font-family="Consolas,Menlo,monospace" font-size="11" fill="#64748b" letter-spacing="1.5">01 // PROFILE SPEC</text>
+
+    <!-- Editorial Title -->
+    <text x="0" y="68" font-family="Segoe UI,system-ui,-apple-system,sans-serif" font-size="34" font-weight="800" fill="#f8fafc" letter-spacing="-0.5">
+      Susmit Choudhury
+    </text>
+    <text x="0" y="98" font-family="Segoe UI,system-ui,-apple-system,sans-serif" font-size="18.5" font-weight="700" fill="url(#titleGrad)">
+      Where real-time engineering meets visual craft.
+    </text>
+
+    <!-- Animated Precision Rule -->
+    <rect x="0" y="116" width="586" height="1.5" rx="1" fill="#1e293b"/>
+    <rect x="0" y="116" width="120" height="1.5" rx="1" fill="url(#titleGrad)">
+      <animate attributeName="x" values="0;466;0" dur="6s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1"/>
+    </rect>
+
+    <!-- 2x2 Bento Spec Grid -->
+    <!-- Card 1: Role -->
+    <g transform="translate(0, 134)">
+      <rect width="284" height="82" rx="12" fill="#0d1526" fill-opacity="0.85" stroke="#ffffff" stroke-opacity="0.08" stroke-width="1"/>
+      <rect x="0" y="16" width="3" height="50" rx="1.5" fill="#00f7ff"/>
+      <text x="16" y="25" font-family="Consolas,Menlo,monospace" font-size="10.5" font-weight="700" fill="#00f7ff" letter-spacing="1.5">ROLE &amp; LEADERSHIP</text>
+      <text x="16" y="47" font-family="Segoe UI,system-ui,sans-serif" font-size="15" font-weight="700" fill="#f1f5f9">Founder @ EdgeLab</text>
+      <text x="16" y="67" font-family="Segoe UI,system-ui,sans-serif" font-size="12.5" fill="#94a3b8">Full Stack Dev · AI/ML Engineer</text>
+    </g>
+
+    <!-- Card 2: Education -->
+    <g transform="translate(302, 134)">
+      <rect width="284" height="82" rx="12" fill="#0d1526" fill-opacity="0.85" stroke="#ffffff" stroke-opacity="0.08" stroke-width="1"/>
+      <rect x="0" y="16" width="3" height="50" rx="1.5" fill="#a78bfa"/>
+      <text x="16" y="25" font-family="Consolas,Menlo,monospace" font-size="10.5" font-weight="700" fill="#a78bfa" letter-spacing="1.5">EDUCATION</text>
+      <text x="16" y="47" font-family="Segoe UI,system-ui,sans-serif" font-size="15" font-weight="700" fill="#f1f5f9">B.Tech CSE (DS &amp; AI-ML)</text>
+      <text x="16" y="67" font-family="Segoe UI,system-ui,sans-serif" font-size="12.5" fill="#94a3b8">Lovely Professional University</text>
+    </g>
+
+    <!-- Card 3: Builds -->
+    <g transform="translate(0, 230)">
+      <rect width="284" height="82" rx="12" fill="#0d1526" fill-opacity="0.85" stroke="#ffffff" stroke-opacity="0.08" stroke-width="1"/>
+      <rect x="0" y="16" width="3" height="50" rx="1.5" fill="#ff5ecb"/>
+      <text x="16" y="25" font-family="Consolas,Menlo,monospace" font-size="10.5" font-weight="700" fill="#ff5ecb" letter-spacing="1.5">ENGINEERING FOCUS</text>
+      <text x="16" y="47" font-family="Segoe UI,system-ui,sans-serif" font-size="15" font-weight="700" fill="#f1f5f9">Real-Time &amp; AI Systems</text>
+      <text x="16" y="67" font-family="Segoe UI,system-ui,sans-serif" font-size="12.5" fill="#94a3b8">Next.js · FastAPI · LLMs · WebSockets</text>
+    </g>
+
+    <!-- Card 4: North Star -->
+    <g transform="translate(302, 230)">
+      <rect width="284" height="82" rx="12" fill="#0d1526" fill-opacity="0.85" stroke="#ffffff" stroke-opacity="0.08" stroke-width="1"/>
+      <rect x="0" y="16" width="3" height="50" rx="1.5" fill="#38bdf8"/>
+      <text x="16" y="25" font-family="Consolas,Menlo,monospace" font-size="10.5" font-weight="700" fill="#38bdf8" letter-spacing="1.5">NORTH STAR</text>
+      <text x="16" y="47" font-family="Segoe UI,system-ui,sans-serif" font-size="15" font-weight="700" fill="#f1f5f9">Elite AI &amp; Product Builder</text>
+      <text x="16" y="67" font-family="Segoe UI,system-ui,sans-serif" font-size="12.5" fill="#94a3b8">High-craft apps with real impact</text>
+    </g>
+
+    <!-- Bottom Motto Bar -->
+    <g transform="translate(0, 334)">
+      <rect width="586" height="36" rx="10" fill="#0b1120" stroke="#ffffff" stroke-opacity="0.07" stroke-width="1"/>
+      <rect x="10" y="8" width="58" height="20" rx="6" fill="#00f7ff" fill-opacity="0.14"/>
+      <text x="39" y="21.5" text-anchor="middle" font-family="Consolas,Menlo,monospace" font-size="10" font-weight="700" fill="#00f7ff">MOTTO</text>
+      <text x="82" y="22.5" font-family="Consolas,Menlo,monospace" font-size="13" font-weight="600" fill="#e2e8f0" letter-spacing="0.5">Code. Create. Innovate. Repeat.</text>
+
+      <!-- Live Signal Equalizer Bars -->
+      <g transform="translate(534, 10)" fill="url(#titleGrad)">
+        <rect x="0" y="6" width="3" height="10" rx="1.5"><animate attributeName="height" values="6;16;6" dur="1.1s" repeatCount="indefinite"/><animate attributeName="y" values="10;0;10" dur="1.1s" repeatCount="indefinite"/></rect>
+        <rect x="6" y="2" width="3" height="14" rx="1.5"><animate attributeName="height" values="14;5;14" dur="0.9s" repeatCount="indefinite"/><animate attributeName="y" values="2;11;2" dur="0.9s" repeatCount="indefinite"/></rect>
+        <rect x="12" y="8" width="3" height="8" rx="1.5"><animate attributeName="height" values="8;16;8" dur="1.3s" repeatCount="indefinite"/><animate attributeName="y" values="8;0;8" dur="1.3s" repeatCount="indefinite"/></rect>
+        <rect x="18" y="4" width="3" height="12" rx="1.5"><animate attributeName="height" values="12;4;12" dur="1.0s" repeatCount="indefinite"/><animate attributeName="y" values="4;12;4" dur="1.0s" repeatCount="indefinite"/></rect>
+        <rect x="24" y="7" width="3" height="9" rx="1.5"><animate attributeName="height" values="9;15;9" dur="1.2s" repeatCount="indefinite"/><animate attributeName="y" values="7;1;7" dur="1.2s" repeatCount="indefinite"/></rect>
+      </g>
+    </g>
+  </g>
+
+  <!-- ==================== RIGHT COLUMN: 3D ISOMETRIC NEURAL CORE ==================== -->
+  <g>
+    <!-- Fiber Optic Conduits (Behind Satellites & Core) -->
+    <g fill="none">
+      <path id="c1" d="M 755,108 C 805,141 810,155 864,170" stroke="#00f7ff" stroke-opacity="0.25" stroke-width="1.5" stroke-dasharray="4 4"/>
+      <path id="c2" d="M 1070,116 C 1026,146 1018,152 972,168" stroke="#a78bfa" stroke-opacity="0.25" stroke-width="1.5" stroke-dasharray="4 4"/>
+      <path id="c3" d="M 1074,320 C 1028,294 1018,245 982,236" stroke="#ff5ecb" stroke-opacity="0.25" stroke-width="1.5" stroke-dasharray="4 4"/>
+
+      <!-- Travelling Data Pulses Along Conduits -->
+      <circle r="3" fill="#00f7ff" filter="url(#softGlow)">
+        <animateMotion dur="2.6s" repeatCount="indefinite"><mpath xlink:href="#c1"/></animateMotion>
+      </circle>
+      <circle r="3" fill="#a78bfa" filter="url(#softGlow)">
+        <animateMotion dur="3.1s" repeatCount="indefinite"><mpath xlink:href="#c2"/></animateMotion>
+      </circle>
+      <circle r="3" fill="#ff5ecb" filter="url(#softGlow)">
+        <animateMotion dur="2.8s" repeatCount="indefinite"><mpath xlink:href="#c3"/></animateMotion>
+      </circle>
+    </g>
+
+    <!-- 3D Isometric Base Pedestal -->
+    <g>
+      <!-- Lower Pedestal Slab -->
+      <polygon points="748.26,299.0 918.0,397.0 918.0,410.0 748.26,312.0" fill="#0a1224" stroke="#00f7ff" stroke-opacity="0.32" stroke-width="1"/>
+      <polygon points="918.0,397.0 1087.74,299.0 1087.74,312.0 918.0,410.0" fill="#070d1a" stroke="#a78bfa" stroke-opacity="0.28" stroke-width="1"/>
+      <polygon points="918.0,201.0 1087.74,299.0 918.0,397.0 748.26,299.0" fill="url(#pedTop)" stroke="#00f7ff" stroke-opacity="0.45" stroke-width="1.2"/>
+      <!-- Isometric Grid Etched on Base Slab -->
+      <line x1="935.32" y1="216.5" x2="775.97" y2="308.5" stroke="#00f7ff" stroke-opacity="0.16" stroke-width="0.9"/>
+      <line x1="900.68" y1="216.5" x2="1060.03" y2="308.5" stroke="#00f7ff" stroke-opacity="0.16" stroke-width="0.9"/>
+      <line x1="956.11" y1="228.5" x2="796.76" y2="320.5" stroke="#00f7ff" stroke-opacity="0.16" stroke-width="0.9"/>
+      <line x1="879.89" y1="228.5" x2="1039.24" y2="320.5" stroke="#00f7ff" stroke-opacity="0.16" stroke-width="0.9"/>
+      <line x1="976.89" y1="240.5" x2="817.54" y2="332.5" stroke="#00f7ff" stroke-opacity="0.16" stroke-width="0.9"/>
+      <line x1="859.11" y1="240.5" x2="1018.46" y2="332.5" stroke="#00f7ff" stroke-opacity="0.16" stroke-width="0.9"/>
+      <line x1="997.67" y1="252.5" x2="838.33" y2="344.5" stroke="#00f7ff" stroke-opacity="0.16" stroke-width="0.9"/>
+      <line x1="838.33" y1="252.5" x2="997.67" y2="344.5" stroke="#00f7ff" stroke-opacity="0.16" stroke-width="0.9"/>
+      <line x1="1018.46" y1="264.5" x2="859.11" y2="356.5" stroke="#00f7ff" stroke-opacity="0.16" stroke-width="0.9"/>
+      <line x1="817.54" y1="264.5" x2="976.89" y2="356.5" stroke="#00f7ff" stroke-opacity="0.16" stroke-width="0.9"/>
+      <line x1="1039.24" y1="276.5" x2="879.89" y2="368.5" stroke="#00f7ff" stroke-opacity="0.16" stroke-width="0.9"/>
+      <line x1="796.76" y1="276.5" x2="956.11" y2="368.5" stroke="#00f7ff" stroke-opacity="0.16" stroke-width="0.9"/>
+      <line x1="1060.03" y1="288.5" x2="900.68" y2="380.5" stroke="#00f7ff" stroke-opacity="0.16" stroke-width="0.9"/>
+      <line x1="775.97" y1="288.5" x2="935.32" y2="380.5" stroke="#00f7ff" stroke-opacity="0.16" stroke-width="0.9"/>
+
+      <!-- Upper Pedestal Slab -->
+      <polygon points="788.1,288.0 918.0,363.0 918.0,373.0 788.1,298.0" fill="#0e1930" stroke="#00f7ff" stroke-opacity="0.45" stroke-width="1"/>
+      <polygon points="918.0,363.0 1047.9,288.0 1047.9,298.0 918.0,373.0" fill="#091122" stroke="#ff5ecb" stroke-opacity="0.35" stroke-width="1"/>
+      <polygon points="918.0,213.0 1047.9,288.0 918.0,363.0 788.1,288.0" fill="#131f3a" stroke="url(#edgeGrad)" stroke-opacity="0.75" stroke-width="1.3"/>
+
+      <!-- Breathing Core Shadow on Pedestal -->
+      <ellipse cx="918" cy="288" rx="52" ry="22" fill="#00f7ff" opacity="0.24" filter="url(#strongGlow)">
+        <animate attributeName="rx" values="56;40;56" dur="5s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1"/>
+        <animate attributeName="opacity" values="0.28;0.14;0.28" dur="5s" repeatCount="indefinite"/>
+      </ellipse>
+
+      <!-- Volumetric Light Beam Rising from Pedestal -->
+      <polygon points="854,286 982,286 958,142 878,142" fill="url(#beamUp)">
+        <animate attributeName="opacity" values="0.55;0.9;0.55" dur="4s" repeatCount="indefinite"/>
+      </polygon>
+    </g>
+
+    <!-- Back Halves of 3D Orbital Rings (Occluded Behind Cube) -->
+    <g fill="none">
+      <path id="orb1Path" d="M 1077.78,132.09 A 168,50 -18 0 1 758.22,235.91 A 168,50 -18 0 1 1077.78,132.09 Z" stroke="none"/>
+      <path id="orb2Path" d="M 1058.93,240.94 A 152,44 22 0 1 777.07,127.06 A 152,44 22 0 1 1058.93,240.94 Z" stroke="none"/>
+      <path d="M 758.22,235.91 A 168,50 -18 0 1 1077.78,132.09" stroke="#00f7ff" stroke-opacity="0.26" stroke-width="1.4" stroke-dasharray="5 5"/>
+      <path d="M 777.07,127.06 A 152,44 22 0 1 1058.93,240.94" stroke="#ff5ecb" stroke-opacity="0.24" stroke-width="1.4"/>
+    </g>
+
+    <!-- Levitating 3D Isometric Glass Cube + Inner Crystal Core -->
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0,0; 0,-14; 0,0" dur="5s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1"/>
+
+      <!-- Inner Wireframe Lattice -->
+      <line x1="918.0" y1="125.0" x2="969.96" y2="155.0" stroke="#a78bfa" stroke-opacity="0.45" stroke-width="1" stroke-dasharray="3 3"/>
+      <line x1="969.96" y1="155.0" x2="918.0" y2="185.0" stroke="#a78bfa" stroke-opacity="0.45" stroke-width="1" stroke-dasharray="3 3"/>
+      <line x1="918.0" y1="185.0" x2="866.04" y2="155.0" stroke="#a78bfa" stroke-opacity="0.45" stroke-width="1" stroke-dasharray="3 3"/>
+      <line x1="866.04" y1="155.0" x2="918.0" y2="125.0" stroke="#a78bfa" stroke-opacity="0.45" stroke-width="1" stroke-dasharray="3 3"/>
+      <line x1="866.04" y1="155.0" x2="866.04" y2="215.0" stroke="#a78bfa" stroke-opacity="0.45" stroke-width="1" stroke-dasharray="3 3"/>
+      <line x1="918.0" y1="185.0" x2="918.0" y2="245.0" stroke="#a78bfa" stroke-opacity="0.45" stroke-width="1" stroke-dasharray="3 3"/>
+      <line x1="969.96" y1="155.0" x2="969.96" y2="215.0" stroke="#a78bfa" stroke-opacity="0.45" stroke-width="1" stroke-dasharray="3 3"/>
+      <line x1="866.04" y1="215.0" x2="918.0" y2="245.0" stroke="#a78bfa" stroke-opacity="0.45" stroke-width="1" stroke-dasharray="3 3"/>
+      <line x1="918.0" y1="245.0" x2="969.96" y2="215.0" stroke="#a78bfa" stroke-opacity="0.45" stroke-width="1" stroke-dasharray="3 3"/>
+
+      <!-- Inner 3D Glowing Octahedron Core -->
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,3; 0,-5; 0,3" dur="3.4s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1"/>
+        <circle cx="918" cy="184" r="34" fill="url(#coreGlow)" opacity="0.65">
+          <animate attributeName="r" values="28;40;28" dur="3s" repeatCount="indefinite"/>
+        </circle>
+        <polygon points="918.0,151.0 937.92,195.5 898.08,195.5" fill="#00f7ff" fill-opacity="0.85" stroke="#ffffff" stroke-opacity="0.55" stroke-width="0.8"/>
+        <polygon points="918.0,151.0 898.08,195.5 898.08,172.5" fill="#38bdf8" fill-opacity="0.65" stroke="#ffffff" stroke-opacity="0.55" stroke-width="0.8"/>
+        <polygon points="918.0,151.0 937.92,172.5 937.92,195.5" fill="#a78bfa" fill-opacity="0.55" stroke="#ffffff" stroke-opacity="0.55" stroke-width="0.8"/>
+        <polygon points="918.0,217.0 898.08,195.5 937.92,195.5" fill="#7c3aed" fill-opacity="0.75" stroke="#ffffff" stroke-opacity="0.55" stroke-width="0.8"/>
+        <polygon points="918.0,217.0 898.08,172.5 898.08,195.5" fill="#ff5ecb" fill-opacity="0.6" stroke="#ffffff" stroke-opacity="0.55" stroke-width="0.8"/>
+      </g>
+
+      <!-- Outer 3D Isometric Glass Faces -->
+      <polygon points="827.93,132.0 918.0,184.0 918.0,288.0 827.93,236.0" fill="url(#cubeLeft)"/>
+      <polygon points="918.0,184.0 1008.07,132.0 1008.07,236.0 918.0,288.0" fill="url(#cubeRight)"/>
+      <polygon points="918.0,80.0 1008.07,132.0 918.0,184.0 827.93,132.0" fill="url(#cubeTop)"/>
+
+      <!-- Glowing Isometric Wireframe Edges -->
+      <line x1="918.0" y1="80.0" x2="1008.07" y2="132.0" stroke="url(#edgeGrad)" stroke-width="1.6" stroke-linecap="round"/>
+      <line x1="1008.07" y1="132.0" x2="918.0" y2="184.0" stroke="url(#edgeGrad)" stroke-width="1.6" stroke-linecap="round"/>
+      <line x1="918.0" y1="184.0" x2="827.93" y2="132.0" stroke="url(#edgeGrad)" stroke-width="1.6" stroke-linecap="round"/>
+      <line x1="827.93" y1="132.0" x2="918.0" y2="80.0" stroke="url(#edgeGrad)" stroke-width="1.6" stroke-linecap="round"/>
+      <line x1="827.93" y1="132.0" x2="827.93" y2="236.0" stroke="url(#edgeGrad)" stroke-width="1.6" stroke-linecap="round"/>
+      <line x1="918.0" y1="184.0" x2="918.0" y2="288.0" stroke="url(#edgeGrad)" stroke-width="1.6" stroke-linecap="round"/>
+      <line x1="1008.07" y1="132.0" x2="1008.07" y2="236.0" stroke="url(#edgeGrad)" stroke-width="1.6" stroke-linecap="round"/>
+      <line x1="827.93" y1="236.0" x2="918.0" y2="288.0" stroke="url(#edgeGrad)" stroke-width="1.6" stroke-linecap="round"/>
+      <line x1="918.0" y1="288.0" x2="1008.07" y2="236.0" stroke="url(#edgeGrad)" stroke-width="1.6" stroke-linecap="round"/>
+
+      <!-- Vertex Specular Nodes -->
+      <circle cx="918.0" cy="80.0" r="2.6" fill="#00f7ff" filter="url(#softGlow)"/>
+      <circle cx="918.0" cy="184.0" r="3" fill="#ffffff" filter="url(#softGlow)"/>
+      <circle cx="918.0" cy="288.0" r="2.6" fill="#ff5ecb" filter="url(#softGlow)"/>
+    </g>
+
+    <!-- Front Halves of 3D Orbital Rings + Orbiting Energy Nodes -->
+    <g fill="none">
+      <path d="M 1077.78,132.09 A 168,50 -18 0 1 758.22,235.91" stroke="#00f7ff" stroke-opacity="0.8" stroke-width="1.8" filter="url(#softGlow)"/>
+      <path d="M 1058.93,240.94 A 152,44 22 0 1 777.07,127.06" stroke="#ff5ecb" stroke-opacity="0.72" stroke-width="1.6" filter="url(#softGlow)"/>
+    </g>
+
+    <!-- Orbiting Spheres Around the 3D Core -->
+    <circle r="4.5" fill="#00f7ff" filter="url(#softGlow)">
+      <animateMotion dur="5.5s" repeatCount="indefinite"><mpath xlink:href="#orb1Path"/></animateMotion>
+    </circle>
+    <circle r="3.5" fill="#ffffff" filter="url(#softGlow)">
+      <animateMotion dur="5.5s" begin="-2.75s" repeatCount="indefinite"><mpath xlink:href="#orb1Path"/></animateMotion>
+    </circle>
+    <circle r="4" fill="#ff5ecb" filter="url(#softGlow)">
+      <animateMotion dur="6.8s" repeatCount="indefinite"><mpath xlink:href="#orb2Path"/></animateMotion>
+    </circle>
+
+    <!-- 3 Floating 3D Isometric Satellite Badges -->
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0,0; 0,-8; 0,0" dur="5.4s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1"/>
+      <polygon points="680.44,77.5 742.79,113.5 742.79,127.5 680.44,91.5" fill="#0d1729" stroke="#00f7ff" stroke-opacity="0.45" stroke-width="1"/>
+      <polygon points="742.79,113.5 789.56,86.5 789.56,100.5 742.79,127.5" fill="#09101f" stroke="#00f7ff" stroke-opacity="0.3" stroke-width="1"/>
+      <polygon points="727.21,50.5 789.56,86.5 742.79,113.5 680.44,77.5" fill="#121e36" stroke="#00f7ff" stroke-opacity="0.85" stroke-width="1.3"/>
+      <g transform="translate(735, 82) rotate(-30) skewX(30) scale(0.92, 0.8)">
+        <text x="0" y="-2" text-anchor="middle" font-family="Segoe UI,system-ui,sans-serif" font-size="11.5" font-weight="800" fill="#f8fafc" letter-spacing="0.8">AI / LLM</text>
+        <text x="0" y="11" text-anchor="middle" font-family="Consolas,Menlo,monospace" font-size="8.5" font-weight="600" fill="#00f7ff">ACTIVE</text>
+      </g>
+    </g>
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0,0; 0,-10; 0,0" dur="6.2s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1"/>
+      <polygon points="1039.44,85.5 1101.79,121.5 1101.79,135.5 1039.44,99.5" fill="#0d1729" stroke="#a78bfa" stroke-opacity="0.45" stroke-width="1"/>
+      <polygon points="1101.79,121.5 1148.56,94.5 1148.56,108.5 1101.79,135.5" fill="#09101f" stroke="#a78bfa" stroke-opacity="0.3" stroke-width="1"/>
+      <polygon points="1086.21,58.5 1148.56,94.5 1101.79,121.5 1039.44,85.5" fill="#121e36" stroke="#a78bfa" stroke-opacity="0.85" stroke-width="1.3"/>
+      <g transform="translate(1094, 90) rotate(-30) skewX(30) scale(0.92, 0.8)">
+        <text x="0" y="-2" text-anchor="middle" font-family="Segoe UI,system-ui,sans-serif" font-size="11.5" font-weight="800" fill="#f8fafc" letter-spacing="0.8">NEXT.JS</text>
+        <text x="0" y="11" text-anchor="middle" font-family="Consolas,Menlo,monospace" font-size="8.5" font-weight="600" fill="#a78bfa">FULLSTACK</text>
+      </g>
+    </g>
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0,0; 0,-7; 0,0" dur="4.8s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1"/>
+      <polygon points="1046.31,307.0 1108.66,343.0 1108.66,357.0 1046.31,321.0" fill="#0d1729" stroke="#ff5ecb" stroke-opacity="0.45" stroke-width="1"/>
+      <polygon points="1108.66,343.0 1153.69,317.0 1153.69,331.0 1108.66,357.0" fill="#09101f" stroke="#ff5ecb" stroke-opacity="0.3" stroke-width="1"/>
+      <polygon points="1091.34,281.0 1153.69,317.0 1108.66,343.0 1046.31,307.0" fill="#121e36" stroke="#ff5ecb" stroke-opacity="0.85" stroke-width="1.3"/>
+      <g transform="translate(1100, 312) rotate(-30) skewX(30) scale(0.92, 0.8)">
+        <text x="0" y="-2" text-anchor="middle" font-family="Segoe UI,system-ui,sans-serif" font-size="11.5" font-weight="800" fill="#f8fafc" letter-spacing="0.8">REALTIME</text>
+        <text x="0" y="11" text-anchor="middle" font-family="Consolas,Menlo,monospace" font-size="8.5" font-weight="600" fill="#ff5ecb">WS / IO</text>
+      </g>
+    </g>
+
+    <!-- Rising 3D Depth Particles -->
+    <g fill="#00f7ff">
+      <circle cx="810" cy="310" r="1.8" opacity="0.7">
+        <animate attributeName="cy" values="330;140" dur="5.2s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;0.85;0" dur="5.2s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="1025" cy="295" r="2.1" fill="#ff5ecb" opacity="0.7">
+        <animate attributeName="cy" values="320;130" dur="6.4s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;0.85;0" dur="6.4s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="885" cy="340" r="1.5" fill="#a78bfa" opacity="0.6">
+        <animate attributeName="cy" values="350;150" dur="4.6s" begin="-2s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;0.8;0" dur="4.6s" begin="-2s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="965" cy="325" r="1.6" fill="#ffffff" opacity="0.6">
+        <animate attributeName="cy" values="335;145" dur="5.8s" begin="-1.2s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;0.75;0" dur="5.8s" begin="-1.2s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+  </g>
+</svg>
