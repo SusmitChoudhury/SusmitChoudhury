@@ -3,21 +3,21 @@
 <img src="assets/banner.svg" alt="Susmit Choudhury — Data Science & ML Engineer" width="100%" />
 
 <a href="https://github.com/SusmitChoudhury">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=900&color=00F7FF&center=true&vCenter=true&width=920&height=50&lines=Data+Science+%26+ML+Engineer+%C2%B7+AI+Implementation+Expert;Founder+%40+EdgeLab+Digital+Solutions;GPT+%C2%B7+Gemini+%C2%B7+Grok+%C2%B7+Kimi+%C2%B7+LLaMA+%C2%B7+n8n+%C2%B7+Whisper+%C2%B7+ElevenLabs;Agentic+Workflows+%C2%B7+Cursor+%C2%B7+Antigravity+%C2%B7+Voice+AI;B.Tech+CSE+(Data+Science+%26+ML)+%40+LPU" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3200&pause=1000&color=E5B985&center=true&vCenter=true&width=920&height=48&lines=Data+Science+%26+ML+Engineer+%C2%B7+AI+Implementation+Specialist;Founder+%40+EdgeLab+Digital+Solutions;GPT+%C2%B7+Gemini+%C2%B7+Grok+%C2%B7+Kimi+%C2%B7+LLaMA+%C2%B7+n8n+%C2%B7+Whisper+%C2%B7+ElevenLabs;Agentic+Workflows+%C2%B7+Antigravity+%C2%B7+Cursor+%C2%B7+Voice+AI;B.Tech+CSE+(Data+Science+%26+ML)+%40+LPU" alt="Typing SVG" />
 </a>
 
 <br/>
 
-<a href="https://susmitchoudhury.github.io/Susmit-Portfolio-Website/"><img src="https://img.shields.io/badge/Portfolio-Visit-00F7FF?style=for-the-badge&logo=firefoxbrowser&logoColor=black&labelColor=0d1117" /></a>
-<a href="https://edge-lab.dev"><img src="https://img.shields.io/badge/EdgeLab-edge--lab.dev-a78bfa?style=for-the-badge&logo=rocket&logoColor=white&labelColor=0d1117" /></a>
-<a href="https://www.linkedin.com/in/susmit-choudhury-a986782a9"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="mailto:info.susmitchoudhury@gmail.com"><img src="https://img.shields.io/badge/Email-Say_Hello-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+<a href="https://susmitchoudhury.github.io/Susmit-Portfolio-Website/"><img src="https://img.shields.io/badge/Portfolio-Visit-d4a574?style=for-the-badge&logo=firefoxbrowser&logoColor=09090b&labelColor=18181b" /></a>
+<a href="https://edge-lab.dev"><img src="https://img.shields.io/badge/EdgeLab-edge--lab.dev-e4e4e7?style=for-the-badge&logo=rocket&logoColor=d4a574&labelColor=18181b" /></a>
+<a href="https://www.linkedin.com/in/susmit-choudhury-a986782a9"><img src="https://img.shields.io/badge/LinkedIn-Connect-e4e4e7?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=18181b" /></a>
+<a href="mailto:info.susmitchoudhury@gmail.com"><img src="https://img.shields.io/badge/Email-Say_Hello-e4e4e7?style=for-the-badge&logo=gmail&logoColor=white&labelColor=18181b" /></a>
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=SusmitChoudhury&label=Profile+Views&color=00b8d4&style=for-the-badge" />
-<img src="https://img.shields.io/github/followers/SusmitChoudhury?style=for-the-badge&logo=github&color=302b63&labelColor=0d1117" />
-<img src="https://img.shields.io/github/stars/SusmitChoudhury?style=for-the-badge&logo=github&color=302b63&labelColor=0d1117" />
+<img src="https://komarev.com/ghpvc/?username=SusmitChoudhury&label=Profile+Views&color=27272a&style=for-the-badge" />
+<img src="https://img.shields.io/github/followers/SusmitChoudhury?style=for-the-badge&logo=github&color=27272a&labelColor=18181b" />
+<img src="https://img.shields.io/github/stars/SusmitChoudhury?style=for-the-badge&logo=github&color=27272a&labelColor=18181b" />
 
 </div>
 
@@ -31,28 +31,14 @@
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/OpenAI_GPT-10a37f?style=for-the-badge&logo=openai&logoColor=white" />
-<img src="https://img.shields.io/badge/Google_Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white" />
-<img src="https://img.shields.io/badge/Grok_%26_Grokbot-0d1117?style=for-the-badge&logo=x&logoColor=white" />
-<img src="https://img.shields.io/badge/Kimi_AI-00C4CC?style=for-the-badge&logoColor=white" />
-<img src="https://img.shields.io/badge/LLaMA_3-0467DF?style=for-the-badge&logo=meta&logoColor=white" />
-<img src="https://img.shields.io/badge/n8n_Automation-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" />
-<img src="https://img.shields.io/badge/Antigravity-7C3AED?style=for-the-badge&logo=google&logoColor=white" />
-<img src="https://img.shields.io/badge/Cursor-000000?style=for-the-badge&logo=cursor&logoColor=white" />
-<img src="https://img.shields.io/badge/Whisper-00B8D4?style=for-the-badge&logo=openai&logoColor=white" />
-<img src="https://img.shields.io/badge/ElevenLabs-111827?style=for-the-badge&logo=elevenlabs&logoColor=white" />
-
-<br/>
-
-<img src="https://skillicons.dev/icons?i=py,fastapi,react,nextjs,ts,js,nodejs,express,mysql,mongodb,sqlite,git,github,cloudflare,netlify,vscode,figma&theme=dark" />
-
-<br/>
-
-<img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
-<img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" />
-<img src="https://img.shields.io/badge/Socket.io-010101?style=for-the-badge&logo=socketdotio&logoColor=white" />
-<img src="https://img.shields.io/badge/WebSockets-00599C?style=for-the-badge&logo=websocket&logoColor=white" />
-<img src="https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white" />
+| Category | Tools, Models &amp; Technologies |
+| :--- | :--- |
+| **🧠 LLMs &amp; Models** | <img src="https://img.shields.io/badge/GPT-18181b?style=for-the-badge&logo=openai&logoColor=white" /> <img src="https://img.shields.io/badge/Gemini-18181b?style=for-the-badge&logo=googlegemini&logoColor=e5b985" /> <img src="https://img.shields.io/badge/Grok_%26_Grokbot-18181b?style=for-the-badge&logo=x&logoColor=white" /> <img src="https://img.shields.io/badge/Kimi_AI-18181b?style=for-the-badge&logo=sparkles&logoColor=e5b985" /> <img src="https://img.shields.io/badge/LLaMA_3-18181b?style=for-the-badge&logo=meta&logoColor=white" /> <img src="https://img.shields.io/badge/Hugging_Face-18181b?style=for-the-badge&logo=huggingface&logoColor=e5b985" /> |
+| **⚙️ Agents &amp; AI IDEs** | <img src="https://img.shields.io/badge/n8n-18181b?style=for-the-badge&logo=n8n&logoColor=e5b985" /> <img src="https://img.shields.io/badge/Antigravity-18181b?style=for-the-badge&logo=google&logoColor=white" /> <img src="https://img.shields.io/badge/Cursor-18181b?style=for-the-badge&logo=cursor&logoColor=white" /> <img src="https://img.shields.io/badge/LangChain-18181b?style=for-the-badge&logo=langchain&logoColor=e5b985" /> <img src="https://img.shields.io/badge/AI_Bots_%26_RAG-18181b?style=for-the-badge&logo=probot&logoColor=white" /> |
+| **🎙️ Voice &amp; Audio AI** | <img src="https://img.shields.io/badge/Whisper-18181b?style=for-the-badge&logo=openai&logoColor=e5b985" /> <img src="https://img.shields.io/badge/ElevenLabs-18181b?style=for-the-badge&logo=elevenlabs&logoColor=white" /> <img src="https://img.shields.io/badge/Faster--Whisper-18181b?style=for-the-badge&logo=audiomack&logoColor=e5b985" /> <img src="https://img.shields.io/badge/Socket.io-18181b?style=for-the-badge&logo=socketdotio&logoColor=white" /> <img src="https://img.shields.io/badge/WebSockets-18181b?style=for-the-badge&logo=websocket&logoColor=e5b985" /> |
+| **📊 Data Science &amp; ML** | <img src="https://img.shields.io/badge/Python-18181b?style=for-the-badge&logo=python&logoColor=e5b985" /> <img src="https://img.shields.io/badge/Jupyter-18181b?style=for-the-badge&logo=jupyter&logoColor=white" /> <img src="https://img.shields.io/badge/Pandas-18181b?style=for-the-badge&logo=pandas&logoColor=e5b985" /> <img src="https://img.shields.io/badge/NumPy-18181b?style=for-the-badge&logo=numpy&logoColor=white" /> <img src="https://img.shields.io/badge/Scikit--Learn-18181b?style=for-the-badge&logo=scikitlearn&logoColor=e5b985" /> <img src="https://img.shields.io/badge/Power_BI-18181b?style=for-the-badge&logo=powerbi&logoColor=e5b985" /> |
+| **🧩 Engineering &amp; Web** | <img src="https://skillicons.dev/icons?i=py,fastapi,react,nextjs,ts,js,nodejs,express,tailwind&theme=dark" /> |
+| **🗄️ Data, Cloud &amp; IoT** | <img src="https://skillicons.dev/icons?i=mysql,mongodb,sqlite,git,github,cloudflare,netlify,figma,vscode&theme=dark" /> <img src="https://img.shields.io/badge/ESP32-18181b?style=for-the-badge&logo=espressif&logoColor=e5b985" /> |
 
 </div>
 
@@ -70,7 +56,7 @@
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=SusmitChoudhury&theme=tokyonight&hide_border=true" />
+<img src="https://streak-stats.demolab.com?user=SusmitChoudhury&background=0D1117&border=27272A&stroke=27272A&ring=D4A574&fire=E5B985&currStreakNum=FAFAFA&sideNums=E4E4E7&currStreakLabel=D4A574&sideLabels=A1A1AA&dates=71717A" />
 
 <br/><br/>
 
@@ -132,7 +118,7 @@ Editorial luxury fashion storefront with interactive collection browsing. [Live 
 
 ## 🏢 EdgeLab & Background
 
-I specialize in **Data Science, Machine Learning & practical AI implementation**—turning foundation models (`GPT`, `Gemini`, `Grok`, `Kimi`, `LLaMA`), voice pipelines (`Whisper`, `ElevenLabs`), and agentic automation (`n8n`, `Antigravity`, `Cursor`) into deployed systems. Alongside my **B.Tech CSE (Data Science & ML)** at LPU, I lead **[EdgeLab Digital Solutions](https://edge-lab.dev)**, delivering web platforms, AI workflows, and brand media for businesses.
+I focus on **Data Science, Machine Learning & practical AI implementation**—turning foundation models (`GPT`, `Gemini`, `Grok`, `Kimi`, `LLaMA`), voice pipelines (`Whisper`, `ElevenLabs`), and agentic automation (`n8n`, `Antigravity`, `Cursor`) into deployed systems. Alongside my **B.Tech CSE (Data Science & ML)** at LPU, I lead **[EdgeLab Digital Solutions](https://edge-lab.dev)**, delivering web platforms, AI workflows, and brand media for businesses.
 
 <div align="center">
 
@@ -140,9 +126,9 @@ I specialize in **Data Science, Machine Learning & practical AI implementation**
 
 <br/><br/>
 
-<a href="https://susmitchoudhury.github.io/Susmit-Portfolio-Website/"><img src="https://img.shields.io/badge/%F0%9F%9A%80_Full_Portfolio-susmitchoudhury.github.io-00F7FF?style=for-the-badge&labelColor=0d1117&logoColor=black" /></a>
-<a href="https://edge-lab.dev/work"><img src="https://img.shields.io/badge/EdgeLab_Work-View_Projects-a78bfa?style=for-the-badge&labelColor=0d1117" /></a>
-<a href="https://instagram.com/edgelab.work"><img src="https://img.shields.io/badge/Instagram-@edgelab.work-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
+<a href="https://susmitchoudhury.github.io/Susmit-Portfolio-Website/"><img src="https://img.shields.io/badge/Full_Portfolio-susmitchoudhury.github.io-d4a574?style=for-the-badge&logo=firefoxbrowser&logoColor=09090b&labelColor=18181b" /></a>
+<a href="https://edge-lab.dev/work"><img src="https://img.shields.io/badge/EdgeLab_Work-View_Projects-e4e4e7?style=for-the-badge&logo=rocket&logoColor=d4a574&labelColor=18181b" /></a>
+<a href="https://instagram.com/edgelab.work"><img src="https://img.shields.io/badge/Instagram-@edgelab.work-e4e4e7?style=for-the-badge&logo=instagram&logoColor=white&labelColor=18181b" /></a>
 
 </div>
 
@@ -172,10 +158,10 @@ I specialize in **Data Science, Machine Learning & practical AI implementation**
 
 <div align="center">
 
-<a href="https://edge-lab.dev/contact"><img src="https://img.shields.io/badge/Start_a_Project-EdgeLab-a78bfa?style=for-the-badge&labelColor=0d1117" /></a>
-<a href="https://wa.me/916000156107"><img src="https://img.shields.io/badge/WhatsApp-Chat-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" /></a>
-<a href="mailto:edgelab.work@gmail.com"><img src="https://img.shields.io/badge/EdgeLab_Email-Write-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-<a href="https://www.linkedin.com/in/susmit-choudhury-a986782a9"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="https://edge-lab.dev/contact"><img src="https://img.shields.io/badge/Start_a_Project-EdgeLab-d4a574?style=for-the-badge&logo=rocket&logoColor=09090b&labelColor=18181b" /></a>
+<a href="https://wa.me/916000156107"><img src="https://img.shields.io/badge/WhatsApp-Chat-e4e4e7?style=for-the-badge&logo=whatsapp&logoColor=d4a574&labelColor=18181b" /></a>
+<a href="mailto:edgelab.work@gmail.com"><img src="https://img.shields.io/badge/EdgeLab_Email-Write-e4e4e7?style=for-the-badge&logo=gmail&logoColor=white&labelColor=18181b" /></a>
+<a href="https://www.linkedin.com/in/susmit-choudhury-a986782a9"><img src="https://img.shields.io/badge/LinkedIn-Connect-e4e4e7?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=18181b" /></a>
 
 <br/>
 
