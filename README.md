@@ -1,258 +1,239 @@
-<!-- ============================================================= -->
-<!--  Susmit Choudhury · GitHub Profile README                      -->
-<!--  Save as README.md in the repo named exactly: SusmitChoudhury  -->
-<!-- ============================================================= -->
-
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:00f7ff&height=250&section=header&text=Susmit%20Choudhury&fontSize=62&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20%26%20ML%20%7C%20Full%20Stack%20%7C%20Real-Time%20Systems&descAlignY=60&descSize=20" width="100%" />
+<img src="assets/banner.svg" alt="Susmit Choudhury" width="100%" />
 
 <a href="https://github.com/SusmitChoudhury">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=900&color=00F7FF&center=true&vCenter=true&width=800&height=50&lines=B.Tech+CSE+(Data+Science+%26+AI-ML)+%40+LPU;Full+Stack+Developer+%7C+MERN+%26+Next.js;Building+Real-Time+%26+AI-Powered+Systems;200%2B+Programming+Problems+Solved;8+Certifications+and+Counting" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=00F7FF&center=true&vCenter=true&width=900&height=50&lines=Founder+%40+EdgeLab+Digital+Solutions;Full+Stack+Developer+%7C+Next.js+%26+React;Building+Real-Time+%26+AI-Powered+Systems;Websites+%C2%B7+Branding+%C2%B7+Video+%C2%B7+Marketing;B.Tech+CSE+(Data+Science+%26+AI-ML)+%40+LPU" alt="Typing SVG" />
 </a>
 
 <br/>
 
-<a href="https://susmitchoudhury.github.io/Susmit-Portfolio-Website/"><img src="https://img.shields.io/badge/🌐_Portfolio-00F7FF?style=for-the-badge&logoColor=black&labelColor=0d1117" /></a>
-<a href="https://www.linkedin.com/in/susmit-choudhury-a986782a9"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="mailto:info.susmitchoudhury@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-<a href="https://github.com/SusmitChoudhury"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
-
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=SusmitChoudhury&label=Profile%20Views&color=00b8d4&style=for-the-badge" />
-<img src="https://img.shields.io/github/followers/SusmitChoudhury?style=for-the-badge&logo=github&color=302b63&labelColor=0d1117" />
-<img src="https://img.shields.io/github/stars/SusmitChoudhury?style=for-the-badge&logo=github&color=302b63&labelColor=0d1117" />
-
-</div>
-
-<br/>
-
-## 👨‍💻 About Me
-
-<img align="right" width="340" alt="Developer" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" />
-
-```python
-class Susmit:
-    name      = "Susmit Choudhury"
-    role      = "B.Tech CSE (Data Science & AI-ML) @ Lovely Professional University"
-    location  = "Punjab, India 🇮🇳  (from Assam)"
-    focus     = ["AI & ML", "Full Stack Web", "Real-Time Systems", "DBMS & APIs"]
-    learning  = ["LLMs & Generative AI", "Next.js + TypeScript", "FastAPI", "DSA"]
-    goal      = "Become an elite AI Engineer & Full Stack Developer"
-    fun_fact  = "I love building visually striking, futuristic projects."
-```
-
-- 🎓 Pursuing **B.Tech in Computer Science & Engineering** at **LPU** (Aug 2025 – Present)
-- 🧠 Built a **team-based AI smart-classroom** with real-time speech-to-text and LLM-generated study material
-- ⚡ Shipped **3+ real-time / interactive apps**, from synchronized video streaming to environmental awareness platforms
-- 🧩 **200+ problems solved** in Python, C and Java
-- 📜 **8 certifications** across Python, DBMS, Generative AI, Power BI, Data Science and Web Scraping
-
-<br clear="right"/>
-
----
-
-## 🛠️ Tech Stack
-
-<div align="center">
-
-**Languages**
-
-<img src="https://skillicons.dev/icons?i=py,c,java,js,ts&theme=dark" />
-
-**Frontend**
-
-<img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind&theme=dark" />
-
-**Backend & Real-Time**
-
-<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi&theme=dark" />
-<img src="https://img.shields.io/badge/Socket.io-010101?style=for-the-badge&logo=socketdotio&logoColor=white" />
-<img src="https://img.shields.io/badge/WebSockets-00599C?style=for-the-badge&logo=websocket&logoColor=white" />
-
-**Databases**
-
-<img src="https://skillicons.dev/icons?i=mysql,mongodb,sqlite&theme=dark" />
-
-**AI / Data**
-
-<img src="https://img.shields.io/badge/LLaMA_3-0467DF?style=for-the-badge&logo=meta&logoColor=white" />
-<img src="https://img.shields.io/badge/Faster--Whisper-412991?style=for-the-badge&logo=openai&logoColor=white" />
-<img src="https://img.shields.io/badge/Beautiful_Soup-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
-<img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" />
-
-**Tools & Hardware**
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,figma&theme=dark" />
-<img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white" />
-<img src="https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white" />
-
-**Soft Skills**
-
-`Problem Solving` · `Team Collaboration` · `Time Management` · `Adaptability`
-
-</div>
-
----
-
-## 🚀 Featured Projects
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🎓 EduPulse Pro — Smart Class AI Sync
-`Dec 2025 – Jan 2026` · **Team project**
-
-Full-stack smart classroom platform for **real-time lecture processing** and **AI-generated study material**. Combines live audio capture, transcription, AI summaries and synchronized classroom updates, with ESP32 hardware talking to the backend and student interfaces.
-
-`Next.js` `React` `TypeScript` `FastAPI` `Python` `WebSockets` `Faster-Whisper` `LLaMA 3` `SQLite` `ESP32`
-
-[🔗 View on GitHub](https://github.com/SusmitChoudhury?tab=repositories)
-
-</td>
-<td width="50%" valign="top">
-
-### 🌱 Green India Initiative
-`Sep 2025 – Oct 2025`
-
-Interactive platform on the **environmental and economic impact of solid waste management** in India. Features an **SVG India heatmap** of waste-generation intensity, gamified Wet / Dry / Plastic / Hazardous segregation, and info on Swachh Bharat Abhiyan and EPR.
-
-`MongoDB` `Express.js` `React.js` `Node.js` `Tailwind CSS` `Clerk API` `Stripe API`
-
-[🔗 View on GitHub](https://github.com/SusmitChoudhury?tab=repositories)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🎬 VibeCast — Real-Time Watch Together
-`Feb 2025 – Mar 2025`
-
-Watch-party platform where multiple users watch **YouTube videos and video files in perfect sync**. Play, Pause, Seek and Buffering events are synchronized via **Socket.io**, plus WhatsApp-style chat, live reactions, persistent identity and a mobile-first UI.
-
-`Node.js` `Express.js` `Socket.io` `WebSockets` `HTML5` `CSS3` `JavaScript`
-
-[🔗 Repository](https://github.com/SusmitChoudhury/VibeCast)
-
-</td>
-<td width="50%" valign="top">
-
-### 📘 EdgeLab Educational Portal
-`Feb 2025 – Mar 2025`
-
-Beginner-focused **CSE learning platform** combining video courses with a problem-solving dashboard organized by category and difficulty. **Piloted across 3 schools** in classroom sessions totalling **30+ hours**.
-
-`HTML5` `CSS3` `Vanilla JavaScript` `YouTube Embed` `GitHub Pages`
-
-[🔗 View on GitHub](https://github.com/SusmitChoudhury?tab=repositories)
-
-</td>
-</tr>
-</table>
-
-<details>
-<summary><b>📦 More projects</b></summary>
-<br/>
-
-| Project | Description | Stack | Links |
-|---|---|---|---|
-| ⌚ **Watch Selling Website** | Modern eCommerce watch store | HTML · CSS · JS | [Repo](https://github.com/SusmitChoudhury/Watch-selling-website) · [Live Demo](https://susmitchoudhury.github.io/Watch-selling-website/) |
-| 🏥 **Health Disease Predictor** | Predicts basic health conditions from heart rate, blood pressure, sugar, temperature and oxygen level, with suggestions | Python | [Repo](https://github.com/SusmitChoudhury/Health-Disease-Predictor) |
-| 🏦 **Banking System** | CLI banking system with debit, credit, balance check and minimum-balance validation | Python · OOP | [Repo](https://github.com/SusmitChoudhury/Banking-System-Python) |
-| 👤 **Personal Portfolio** | Clean, responsive portfolio website | HTML · CSS · JS | [Live](https://susmitchoudhury.github.io/Susmit-Portfolio-Website/) |
-
-</details>
-
----
-
-## 📜 Certifications
-
-<div align="center">
-
-| | Certification | Issuer | Verify |
-|:-:|---|---|:-:|
-| 🐍 | **Programming Fundamentals using Python — Part 1 & 2** | Infosys Springboard | [View](https://drive.google.com/file/d/1evsely6irLaccojOkSqXQBRHrN32X-L0/view?usp=drive_link) |
-| 🏆 | **Kaggle Python Coder** | Kaggle | [View](https://drive.google.com/file/d/1QxRH9Ol0xVw-jlOKYlKjlli51tc8igue/view?usp=drive_link) |
-| 🔬 | **Introduction to Data Science — Job Simulation** | Forage | [View](https://drive.google.com/file/d/1UI_1emo8WZ6zusSFpFcVMwvqa1SrOxDk/view?usp=drive_link) |
-| 🕸️ | **Web Scraping with Beautiful Soup** | Simplilearn | [View](https://drive.google.com/file/d/15t0EzowsmpVFB-weKkKdrB0fwfRKsaVJ/view?usp=drive_link) |
-| 🗄️ | **DBMS — Master the Fundamentals & Advanced Concepts** | Scaler | [View](https://drive.google.com/file/d/13-K8aiD5r_SMakmAqp-UkUfiXa0k8Z6m/view?usp=drive_link) |
-| 🤖 | **Introduction to Generative AI Studio** | Simplilearn | [View](https://drive.google.com/file/d/1z7TfSLqcjayh2THLktvZz5rsr-6ozKLm/view?usp=drive_link) |
-| 📊 | **Advanced Power BI Workshop** | upGrad | [View](https://drive.google.com/file/d/1vgk1KREajFHc0f8sG_lX3iyIcslkSGBq/view?usp=drive_link) |
-| ⏱️ | **Time Management MOOC** | MOOC | [View](https://drive.google.com/file/d/1qx4omWKhtadTNixYdT6pWM2y4ySlkbhw/view?usp=drive_link) |
-
-</div>
-
----
-
-## 🏅 Achievements
-
-| | |
-|---|---|
-| 🧩 **200+ problems solved** | Consistent practice in Python, C and Java |
-| ⚡ **3+ real-time / interactive apps** | Synchronized video streaming, solid-waste-management platform and more |
-| 🤖 **AI smart-classroom (team)** | Hardware + real-time communication + speech-to-text + LLM study-material generation |
-| 🏫 **Pilot in 3 schools** | EdgeLab tested in 30+ hours of live classroom sessions |
-| 📜 **8 certifications** | Python, DBMS, Generative AI, Data Science, Power BI, Web Scraping |
-
----
-
-## 🎓 Education
-
-| Institution | Program | Period |
-|---|---|---|
-| **Lovely Professional University**, Phagwara, Punjab | B.Tech — Computer Science & Engineering | Aug 2025 – Present |
-| **Krishna Kanta Handiqui Senior Secondary School**, Pathsala, Assam | Higher Secondary | May 2023 – Mar 2025 |
-| **Swahid Akshendra Uccha Madhyamik Vidyalaya**, Pathsala, Assam | Secondary | Jun 2022 – Mar 2023 |
-
----
-
-## 📊 GitHub Analytics
-
-<div align="center">
-
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=SusmitChoudhury&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SusmitChoudhury&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
-
-<br/>
-
-<img src="https://streak-stats.demolab.com?user=SusmitChoudhury&theme=tokyonight&hide_border=true" />
-
-<br/><br/>
-
-<img src="https://ghchart.rshah.org/00b8d4/SusmitChoudhury" alt="Contribution chart" width="90%" />
-
-</div>
-
----
-
-## 🎯 Current Focus
-
-- [x] 🤖 AI & Machine Learning, LLMs and Generative AI
-- [x] ⚛️ Full Stack Development (MERN, Next.js, FastAPI)
-- [x] ⚡ Real-Time Applications (Socket.io, WebSockets)
-- [x] 🧠 DSA & Problem Solving
-- [x] 🌍 Open Source Contributions
-
----
-
-## 📫 Let's Connect
-
-<div align="center">
-
-**Open to internships, collaborations and open-source projects.**
-
-<a href="https://susmitchoudhury.github.io/Susmit-Portfolio-Website/"><img src="https://img.shields.io/badge/Portfolio-Visit-00F7FF?style=for-the-badge&labelColor=0d1117" /></a>
+<a href="https://susmitchoudhury.github.io/Susmit-Portfolio-Website/"><img src="https://img.shields.io/badge/Portfolio-Visit-00F7FF?style=for-the-badge&logo=firefoxbrowser&logoColor=black&labelColor=0d1117" /></a>
+<a href="https://edge-lab.dev"><img src="https://img.shields.io/badge/EdgeLab-edge--lab.dev-a78bfa?style=for-the-badge&logo=rocket&logoColor=white&labelColor=0d1117" /></a>
 <a href="https://www.linkedin.com/in/susmit-choudhury-a986782a9"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 <a href="mailto:info.susmitchoudhury@gmail.com"><img src="https://img.shields.io/badge/Email-Say_Hello-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 
 <br/><br/>
 
+<img src="https://komarev.com/ghpvc/?username=SusmitChoudhury&label=Profile+Views&color=00b8d4&style=for-the-badge" />
+<img src="https://img.shields.io/github/followers/SusmitChoudhury?style=for-the-badge&logo=github&color=302b63&labelColor=0d1117" />
+<img src="https://img.shields.io/github/stars/SusmitChoudhury?style=for-the-badge&logo=github&color=302b63&labelColor=0d1117" />
+
+</div>
+
+<img src="assets/divider.svg" width="100%" />
+
+## 👨‍💻 About Me
+
+<img align="right" width="320" alt="Developer" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" />
+
+```python
+class Susmit:
+    name     = "Susmit Choudhury"
+    roles    = ["Founder @ EdgeLab", "Full Stack Developer", "AI/ML Student"]
+    studying = "B.Tech CSE (Data Science & AI-ML) @ Lovely Professional University"
+    based_in = "Punjab, India 🇮🇳"
+    builds   = ["Business websites", "Real-time systems", "AI-powered apps"]
+    learning = ["LLMs & Generative AI", "Next.js + TypeScript", "FastAPI", "DSA"]
+    goal     = "Become an elite AI Engineer & Full Stack Developer"
+    motto    = "Code. Create. Innovate. Repeat."
+```
+
+I build things that sit between **engineering and design**: fast, visually striking products backed by real-time infrastructure and a bit of AI. Alongside my degree, I run **EdgeLab**, a digital agency that helps businesses get online, get noticed and get customers.
+
+<br clear="right"/>
+
+<img src="assets/divider.svg" width="100%" />
+
+## 🚀 Experience
+
+### 🏢 Founder, EdgeLab Digital Solutions &nbsp;·&nbsp; [edge-lab.dev](https://edge-lab.dev)
+
+<div align="center">
+
+<a href="https://edge-lab.dev"><img src="https://img.shields.io/badge/Visit-edge--lab.dev-a78bfa?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=0d1117" /></a>
+<a href="https://edge-lab.dev/work"><img src="https://img.shields.io/badge/Our_Work-View_Projects-00F7FF?style=for-the-badge&labelColor=0d1117&logoColor=black" /></a>
+<a href="https://instagram.com/edgelab.work"><img src="https://img.shields.io/badge/Instagram-@edgelab.work-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
+<a href="https://wa.me/916000156107"><img src="https://img.shields.io/badge/WhatsApp-Chat_Now-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" /></a>
+
+</div>
+
+> **EdgeLab** is a creative technology studio built for practical business impact. Instead of juggling freelancers, template sites and overpriced retainers, clients get **one accountable partner** covering web engineering, commercial photography, short-form video and performance marketing, and they work **directly with the people building their presence**.
+
+#### 🧩 What EdgeLab delivers
+
+| | Service | What it covers |
+|:-:|---|---|
+| 🌐 | **Website Design & Development** | Bespoke, mobile-first sites on Next.js & React with clean code and conversion-focused UX |
+| 🛒 | **E-Commerce Websites** | Custom catalogs, fast cart & checkout, payment gateway integrations |
+| ⚙️ | **Business Systems & Integrations** | Admin dashboards, client portals, live kitchen/dispatch systems, custom APIs |
+| 📸 | **Brand & Product Photography** | On-site and studio shoots for food, interiors, products and brand identity |
+| 🎬 | **Reels & Short-Form Video** | High-retention 9:16 reels: direction, editing, colour and sound design |
+| ✍️ | **Content Strategy & Production** | Brand voice, editorial calendars, copywriting and scripts |
+| 📱 | **Social Media Management** | Feed curation, carousels and graphics, captions and consistent publishing |
+| 📍 | **Google Business Profile** | Verification support, photo uploads and local SEO optimisation |
+| 📈 | **Performance Marketing** | Meta ad campaigns, landing pages, audience segmentation and retargeting |
+| 🛡️ | **Maintenance & Support** | Uptime monitoring, updates, SSL/domain care and direct WhatsApp support |
+
+#### 🏆 Selected EdgeLab work
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**🍽️ Smart Restaurant Experience**
+
+A digital dining ecosystem that removes physical-menu bottlenecks. Guests scan a table QR code, browse a visual menu with dietary filters, order in real time and request service. Staff run a synchronized admin portal for kitchen dispatch, inventory alerts and table turnover.
+
+[▶ Live Experience](https://restaurant-live-portal.netlify.app/) · [🛠 Admin Demo](https://restaurant-live-portal.netlify.app/admin)
+
+</td>
+<td width="50%" valign="top">
+
+**👗 NOIRÉ Couture & Fashion Atelier**
+
+A luxury fashion platform designed as an immersive digital runway: cinematic editorial imagery, curated collection catalogs and tactile product interactions that build confidence and convert discerning buyers.
+
+[▶ Live Experience](https://noire-couture.netlify.app/)
+
+</td>
+</tr>
+</table>
+
+#### 🔄 How I work with clients
+
+`01 Understand` → `02 Plan` → `03 Design & Build` → `04 Launch & Verify` → `05 Support & Improve`
+
+---
+
+### 🛠️ Full Stack Developer: Real-Time & AI Projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**🎓 EduPulse Pro, Smart Class AI Sync** · *Team project*
+
+Full-stack smart classroom platform for real-time lecture processing and AI-generated study material. Integrated live audio capture, transcription, AI summaries and ESP32 hardware with backend services and student interfaces.
+
+`Next.js` `React` `TypeScript` `FastAPI` `WebSockets` `Faster-Whisper` `LLaMA 3` `SQLite` `ESP32`
+
+</td>
+<td width="50%" valign="top">
+
+**🎬 VibeCast, Real-Time Watch Together**
+
+Watch-party platform syncing Play, Pause, Seek and Buffering across users through Socket.io, with live chat, reactions and a mobile-first UI. [Repo](https://github.com/SusmitChoudhury/VibeCast)
+
+`Node.js` `Express` `Socket.io` `WebSockets` `JavaScript`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**🌱 Green India Initiative**
+
+Interactive platform on the impact of solid waste management in India, with an SVG heatmap and gamified waste-segregation activities.
+
+`MongoDB` `Express` `React` `Node.js` `Tailwind` `Clerk` `Stripe`
+
+</td>
+<td width="50%" valign="top">
+
+**📘 EdgeLab Educational Portal**
+
+Beginner CSE learning platform with courses and a graded problem-solving dashboard, piloted across **3 schools** over **30+ classroom hours**.
+
+`HTML5` `CSS3` `JavaScript`
+
+</td>
+</tr>
+</table>
+
+<img src="assets/divider.svg" width="100%" />
+
+## 🌐 Portfolio
+
+<div align="center">
+
+<a href="https://susmitchoudhury.github.io/Susmit-Portfolio-Website/">
+  <img src="https://img.shields.io/badge/%F0%9F%9A%80_Open_My_Portfolio-susmitchoudhury.github.io-00F7FF?style=for-the-badge&labelColor=0d1117&logoColor=black" height="42" />
+</a>
+
+*Projects, skills and the story so far, all in one place.*
+
+</div>
+
+<img src="assets/divider.svg" width="100%" />
+
+## 🛠️ Tech Stack
+
+<div align="center">
+
+| | |
+|:-:|:-:|
+| **Languages** | <img src="https://skillicons.dev/icons?i=py,c,java,js,ts&theme=dark" /> |
+| **Frontend** | <img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind&theme=dark" /> |
+| **Backend** | <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi&theme=dark" /> |
+| **Databases** | <img src="https://skillicons.dev/icons?i=mysql,mongodb,sqlite&theme=dark" /> |
+| **Tools** | <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,netlify,cloudflare&theme=dark" /> |
+
+<img src="https://img.shields.io/badge/Socket.io-010101?style=for-the-badge&logo=socketdotio&logoColor=white" />
+<img src="https://img.shields.io/badge/WebSockets-00599C?style=for-the-badge&logo=websocket&logoColor=white" />
+<img src="https://img.shields.io/badge/LLaMA_3-0467DF?style=for-the-badge&logo=meta&logoColor=white" />
+<img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
+<img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" />
+<img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white" />
+<img src="https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white" />
+
+</div>
+
+<img src="assets/divider.svg" width="100%" />
+
+## 📊 GitHub Activity
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com?user=SusmitChoudhury&theme=tokyonight&hide_border=true" />
+
+<!-- Animated snake: enable AFTER running the "Generate Snake" workflow once (see notes), then delete these comment markers.
+<br/><br/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SusmitChoudhury/SusmitChoudhury/output/github-snake-dark.svg" />
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/SusmitChoudhury/SusmitChoudhury/output/github-snake.svg" />
+</picture>
+-->
+
+</div>
+
+<img src="assets/divider.svg" width="100%" />
+
+## 🎯 Current Focus
+
+- [x] 🤖 AI/ML, LLMs and Generative AI
+- [x] ⚛️ Full Stack: MERN, Next.js, FastAPI
+- [x] ⚡ Real-Time Apps: Socket.io, WebSockets
+- [x] 🏢 Growing EdgeLab into a full-service digital studio
+- [x] 🧠 DSA & Problem Solving
+
+<img src="assets/divider.svg" width="100%" />
+
+## 📫 Let's Build Something
+
+<div align="center">
+
+**Need a website, brand content or a growth system for your business? Or want to collaborate on AI and real-time projects?**
+
+<a href="https://edge-lab.dev/contact"><img src="https://img.shields.io/badge/Start_a_Project-EdgeLab-a78bfa?style=for-the-badge&labelColor=0d1117" /></a>
+<a href="https://wa.me/916000156107"><img src="https://img.shields.io/badge/WhatsApp-Chat-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" /></a>
+<a href="mailto:edgelab.work@gmail.com"><img src="https://img.shields.io/badge/EdgeLab_Email-Write-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+<a href="https://www.linkedin.com/in/susmit-choudhury-a986782a9"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+
+<br/>
+
 ### *“Code. Create. Innovate. Repeat.”*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:00f7ff&height=140&section=footer" width="100%" />
+<img src="assets/footer.svg" width="100%" />
 
 </div>
