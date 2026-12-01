@@ -1,0 +1,236 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360">
+  <defs>
+    <linearGradient id="stBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#060913"/>
+      <stop offset="50%" stop-color="#0b1121"/>
+      <stop offset="100%" stop-color="#130b26"/>
+    </linearGradient>
+    <linearGradient id="stBorder" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#00f7ff" stop-opacity="0.42"/>
+      <stop offset="50%" stop-color="#a78bfa" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#ff5ecb" stop-opacity="0.42"/>
+    </linearGradient>
+    <linearGradient id="stGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#00f7ff"/>
+      <stop offset="50%" stop-color="#a78bfa"/>
+      <stop offset="100%" stop-color="#ff5ecb"/>
+    </linearGradient>
+    <linearGradient id="stSweep" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#00f7ff" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="stGrid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#ffffff" stroke-opacity="0.03" stroke-width="1"/>
+    </pattern>
+    <filter id="stGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="stClip"><rect width="1200" height="360" rx="20"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#stClip)">
+    <rect width="1200" height="360" rx="20" fill="url(#stBg)"/>
+    <rect width="1200" height="360" rx="20" fill="url(#stGrid)"/>
+    <rect x="-280" y="0" width="240" height="360" fill="url(#stSweep)" transform="skewX(-16)">
+      <animate attributeName="x" values="-280;1500" dur="7.5s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <rect x="0.75" y="0.75" width="1198.5" height="358.5" rx="20" fill="none" stroke="url(#stBorder)" stroke-width="1.5"/>
+
+  <!-- Header Bar -->
+  <g transform="translate(42, 30)">
+    <text x="0" y="20" font-family="Segoe UI,system-ui,-apple-system,sans-serif" font-size="22" font-weight="800" fill="#f8fafc" letter-spacing="-0.2">
+      AI Ecosystem &amp; Engineering Stack
+    </text>
+    <text x="0" y="40" font-family="Consolas,Menlo,monospace" font-size="11.5" fill="#94a3b8" letter-spacing="0.8">
+      HANDS-ON IMPLEMENTATION ACROSS LLMS, VOICE AI, AGENTIC IDES &amp; DATA SCIENCE
+    </text>
+
+    <rect x="854" y="8" width="262" height="28" rx="14" fill="#0f172a" stroke="#a78bfa" stroke-opacity="0.4" stroke-width="1"/>
+    <circle cx="872" cy="22" r="4" fill="#00f7ff" filter="url(#stGlow)">
+      <animate attributeName="opacity" values="1;0.3;1" dur="1.8s" repeatCount="indefinite"/>
+    </circle>
+    <text x="886" y="26" font-family="Consolas,Menlo,monospace" font-size="10.5" font-weight="700" fill="#e2e8f0" letter-spacing="1.1">PRODUCTION AI ARSENAL</text>
+  </g>
+
+  <!-- 4 Pillar Cards -->
+    <g transform="translate(42, 86)">
+      <rect width="264" height="240" rx="14" fill="#0b1222" fill-opacity="0.90" stroke="#ffffff" stroke-opacity="0.09" stroke-width="1"/>
+      <rect x="0" y="0" width="264" height="2.5" rx="1.25" fill="#00f7ff" opacity="0.85"/>
+      <text x="16" y="28" font-family="Consolas,Menlo,monospace" font-size="10.5" font-weight="700" fill="#00f7ff" letter-spacing="1.4">01 // MODELS</text>
+      <text x="16" y="54" font-family="Segoe UI,system-ui,sans-serif" font-size="15.5" font-weight="800" fill="#f8fafc">Foundation LLMs</text>
+      <line x1="16" y1="74" x2="248" y2="74" stroke="#1e293b" stroke-width="1"/>
+
+      <!-- Floating 3D Isometric Cube Icon -->
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,0; 0,-5; 0,0" dur="4.8s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1"/>
+        <polygon points="214.95,16.0 234.0,27.0 234.0,49.0 214.95,38.0" fill="#00f7ff" fill-opacity="0.16"/>
+        <polygon points="234.0,27.0 253.05,16.0 253.05,38.0 234.0,49.0" fill="#0f172a" fill-opacity="0.85"/>
+        <polygon points="234.0,5.0 253.05,16.0 234.0,27.0 214.95,16.0" fill="#00f7ff" fill-opacity="0.32"/>
+          <line x1="234.0" y1="5.0" x2="253.05" y2="16.0" stroke="#00f7ff" stroke-opacity="0.85" stroke-width="1"/>
+          <line x1="253.05" y1="16.0" x2="234.0" y2="27.0" stroke="#00f7ff" stroke-opacity="0.85" stroke-width="1"/>
+          <line x1="234.0" y1="27.0" x2="214.95" y2="16.0" stroke="#00f7ff" stroke-opacity="0.85" stroke-width="1"/>
+          <line x1="214.95" y1="16.0" x2="234.0" y2="5.0" stroke="#00f7ff" stroke-opacity="0.85" stroke-width="1"/>
+          <line x1="214.95" y1="16.0" x2="214.95" y2="38.0" stroke="#00f7ff" stroke-opacity="0.85" stroke-width="1"/>
+          <line x1="234.0" y1="27.0" x2="234.0" y2="49.0" stroke="#00f7ff" stroke-opacity="0.85" stroke-width="1"/>
+          <line x1="253.05" y1="16.0" x2="253.05" y2="38.0" stroke="#00f7ff" stroke-opacity="0.85" stroke-width="1"/>
+          <line x1="214.95" y1="38.0" x2="234.0" y2="49.0" stroke="#00f7ff" stroke-opacity="0.85" stroke-width="1"/>
+          <line x1="234.0" y1="49.0" x2="253.05" y2="38.0" stroke="#00f7ff" stroke-opacity="0.85" stroke-width="1"/>
+      </g>
+
+      <!-- Tech Pills -->
+        <rect x="16" y="96" width="112" height="32" rx="8" fill="#111a2e" stroke="#00f7ff" stroke-opacity="0.26" stroke-width="1"/>
+        <circle cx="27" cy="112" r="2.2" fill="#00f7ff"/>
+        <text x="35" y="116" font-family="Segoe UI,system-ui,sans-serif" font-size="10.8" font-weight="600" fill="#e2e8f0">GPT / OpenAI</text>
+        <rect x="136" y="96" width="112" height="32" rx="8" fill="#111a2e" stroke="#00f7ff" stroke-opacity="0.26" stroke-width="1"/>
+        <circle cx="147" cy="112" r="2.2" fill="#00f7ff"/>
+        <text x="155" y="116" font-family="Segoe UI,system-ui,sans-serif" font-size="10.8" font-weight="600" fill="#e2e8f0">Gemini</text>
+        <rect x="16" y="138" width="112" height="32" rx="8" fill="#111a2e" stroke="#00f7ff" stroke-opacity="0.26" stroke-width="1"/>
+        <circle cx="27" cy="154" r="2.2" fill="#00f7ff"/>
+        <text x="35" y="158" font-family="Segoe UI,system-ui,sans-serif" font-size="10.8" font-weight="600" fill="#e2e8f0">Grok · Grokbot</text>
+        <rect x="136" y="138" width="112" height="32" rx="8" fill="#111a2e" stroke="#00f7ff" stroke-opacity="0.26" stroke-width="1"/>
+        <circle cx="147" cy="154" r="2.2" fill="#00f7ff"/>
+        <text x="155" y="158" font-family="Segoe UI,system-ui,sans-serif" font-size="10.8" font-weight="600" fill="#e2e8f0">Kimi</text>
+        <rect x="16" y="180" width="112" height="32" rx="8" fill="#111a2e" stroke="#00f7ff" stroke-opacity="0.26" stroke-width="1"/>
+        <circle cx="27" cy="196" r="2.2" fill="#00f7ff"/>
+        <text x="35" y="200" font-family="Segoe UI,system-ui,sans-serif" font-size="10.8" font-weight="600" fill="#e2e8f0">LLaMA 3</text>
+        <rect x="136" y="180" width="112" height="32" rx="8" fill="#111a2e" stroke="#00f7ff" stroke-opacity="0.26" stroke-width="1"/>
+        <circle cx="147" cy="196" r="2.2" fill="#00f7ff"/>
+        <text x="155" y="200" font-family="Segoe UI,system-ui,sans-serif" font-size="10.8" font-weight="600" fill="#e2e8f0">Prompt Design</text>
+    </g>
+    <g transform="translate(326, 86)">
+      <rect width="264" height="240" rx="14" fill="#0b1222" fill-opacity="0.90" stroke="#ffffff" stroke-opacity="0.09" stroke-width="1"/>
+      <rect x="0" y="0" width="264" height="2.5" rx="1.25" fill="#a78bfa" opacity="0.85"/>
+      <text x="16" y="28" font-family="Consolas,Menlo,monospace" font-size="10.5" font-weight="700" fill="#a78bfa" letter-spacing="1.4">02 // AGENTIC</text>
+      <text x="16" y="54" font-family="Segoe UI,system-ui,sans-serif" font-size="15.5" font-weight="800" fill="#f8fafc">Automation &amp; IDEs</text>
+      <line x1="16" y1="74" x2="248" y2="74" stroke="#1e293b" stroke-width="1"/>
+
+      <!-- Floating 3D Isometric Cube Icon -->
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,0; 0,-5; 0,0" dur="5.4s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1"/>
+        <polygon points="214.95,16.0 234.0,27.0 234.0,49.0 214.95,38.0" fill="#a78bfa" fill-opacity="0.16"/>
+        <polygon points="234.0,27.0 253.05,16.0 253.05,38.0 234.0,49.0" fill="#0f172a" fill-opacity="0.85"/>
+        <polygon points="234.0,5.0 253.05,16.0 234.0,27.0 214.95,16.0" fill="#a78bfa" fill-opacity="0.32"/>
+          <line x1="234.0" y1="5.0" x2="253.05" y2="16.0" stroke="#a78bfa" stroke-opacity="0.85" stroke-width="1"/>
+          <line x1="253.05" y1="16.0" x2="234.0" y2="27.0" stroke="#a78bfa" stroke-opacity="0.85" stroke-width="1"/>
+          <line x1="234.0" y1="27.0" x2="214.95" y2="16.0" stroke="#a78bfa" stroke-opacity="0.85" stroke-width="1"/>
+          <line x1="214.95" y1="16.0" x2="234.0" y2="5.0" stroke="#a78bfa" stroke-opacity="0.85" stroke-width="1"/>
+          <line x1="214.95" y1="16.0" x2="214.95" y2="38.0" stroke="#a78bfa" stroke-opacity="0.85" stroke-width="1"/>
+          <line x1="234.0" y1="27.0" x2="234.0" y2="49.0" stroke="#a78bfa" stroke-opacity="0.85" stroke-width="1"/>
+          <line x1="253.05" y1="16.0" x2="253.05" y2="38.0" stroke="#a78bfa" stroke-opacity="0.85" stroke-width="1"/>
+          <line x1="214.95" y1="38.0" x2="234.0" y2="49.0" stroke="#a78bfa" stroke-opacity="0.85" stroke-width="1"/>
+          <line x1="234.0" y1="49.0" x2="253.05" y2="38.0" stroke="#a78bfa" stroke-opacity="0.85" stroke-width="1"/>
+      </g>
+
+      <!-- Tech Pills -->
+        <rect x="16" y="96" width="112" height="32" rx="8" fill="#111a2e" stroke="#a78bfa" stroke-opacity="0.26" stroke-width="1"/>
+        <circle cx="27" cy="112" r="2.2" fill="#a78bfa"/>
+        <text x="35" y="116" font-family="Segoe UI,system-ui,sans-serif" font-size="10.8" font-weight="600" fill="#e2e8f0">n8n Workflows</text>
+        <rect x="136" y="96" width="112" height="32" rx="8" fill="#111a2e" stroke="#a78bfa" stroke-opacity="0.26" stroke-width="1"/>
+        <circle cx="147" cy="112" r="2.2" fill="#a78bfa"/>
+        <text x="155" y="116" font-family="Segoe UI,system-ui,sans-serif" font-size="10.8" font-weight="600" fill="#e2e8f0">Antigravity</text>
+        <rect x="16" y="138" width="112" height="32" rx="8" fill="#111a2e" stroke="#a78bfa" stroke-opacity="0.26" stroke-width="1"/>
+        <circle cx="27" cy="154" r="2.2" fill="#a78bfa"/>
+        <text x="35" y="158" font-family="Segoe UI,system-ui,sans-serif" font-size="10.8" font-weight="600" fill="#e2e8f0">Cursor IDE</text>
+        <rect x="136" y="138" width="112" height="32" rx="8" fill="#111a2e" stroke="#a78bfa" stroke-opacity="0.26" stroke-width="1"/>
+        <circle cx="147" cy="154" r="2.2" fill="#a78bfa"/>
+        <text x="155" y="158" font-family="Segoe UI,system-ui,sans-serif" font-size="10.8" font-weight="600" fill="#e2e8f0">Custom Bots</text>
+        <rect x="16" y="180" width="112" height="32" rx="8" fill="#111a2e" stroke="#a78bfa" stroke-opacity="0.26" stroke-width="1"/>
+        <circle cx="27" cy="196" r="2.2" fill="#a78bfa"/>
+        <text x="35" y="200" font-family="Segoe UI,system-ui,sans-serif" font-size="10.8" font-weight="600" fill="#e2e8f0">RAG Pipelines</text>
+        <rect x="136" y="180" width="112" height="32" rx="8" fill="#111a2e" stroke="#a78bfa" stroke-opacity="0.26" stroke-width="1"/>
+        <circle cx="147" cy="196" r="2.2" fill="#a78bfa"/>
+        <text x="155" y="200" font-family="Segoe UI,system-ui,sans-serif" font-size="10.8" font-weight="600" fill="#e2e8f0">Agentic Flows</text>
+    </g>
+    <g transform="translate(610, 86)">
+      <rect width="264" height="240" rx="14" fill="#0b1222" fill-opacity="0.90" stroke="#ffffff" stroke-opacity="0.09" stroke-width="1"/>
+      <rect x="0" y="0" width="264" height="2.5" rx="1.25" fill="#ff5ecb" opacity="0.85"/>
+      <text x="16" y="28" font-family="Consolas,Menlo,monospace" font-size="10.5" font-weight="700" fill="#ff5ecb" letter-spacing="1.4">03 // MULTIMODAL</text>
+      <text x="16" y="54" font-family="Segoe UI,system-ui,sans-serif" font-size="15.5" font-weight="800" fill="#f8fafc">Voice &amp; Real-Time</text>
+      <line x1="16" y1="74" x2="248" y2="74" stroke="#1e293b" stroke-width="1"/>
+
+      <!-- Floating 3D Isometric Cube Icon -->
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,0; 0,-5; 0,0" dur="5.0s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1"/>
+        <polygon points="214.95,16.0 234.0,27.0 234.0,49.0 214.95,38.0" fill="#ff5ecb" fill-opacity="0.16"/>
+        <polygon points="234.0,27.0 253.05,16.0 253.05,38.0 234.0,49.0" fill="#0f172a" fill-opacity="0.85"/>
+        <polygon points="234.0,5.0 253.05,16.0 234.0,27.0 214.95,16.0" fill="#ff5ecb" fill-opacity="0.32"/>
+          <line x1="234.0" y1="5.0" x2="253.05" y2="16.0" stroke="#ff5ecb" stroke-opacity="0.85" stroke-width="1"/>
+          <line x1="253.05" y1="16.0" x2="234.0" y2="27.0" stroke="#ff5ecb" stroke-opacity="0.85" stroke-width="1"/>
+          <line x1="234.0" y1="27.0" x2="214.95" y2="16.0" stroke="#ff5ecb" stroke-opacity="0.85" stroke-width="1"/>
+          <line x1="214.95" y1="16.0" x2="234.0" y2="5.0" stroke="#ff5ecb" stroke-opacity="0.85" stroke-width="1"/>
+          <line x1="214.95" y1="16.0" x2="214.95" y2="38.0" stroke="#ff5ecb" stroke-opacity="0.85" stroke-width="1"/>
+          <line x1="234.0" y1="27.0" x2="234.0" y2="49.0" stroke="#ff5ecb" stroke-opacity="0.85" stroke-width="1"/>
+          <line x1="253.05" y1="16.0" x2="253.05" y2="38.0" stroke="#ff5ecb" stroke-opacity="0.85" stroke-width="1"/>
+          <line x1="214.95" y1="38.0" x2="234.0" y2="49.0" stroke="#ff5ecb" stroke-opacity="0.85" stroke-width="1"/>
+          <line x1="234.0" y1="49.0" x2="253.05" y2="38.0" stroke="#ff5ecb" stroke-opacity="0.85" stroke-width="1"/>
+      </g>
+
+      <!-- Tech Pills -->
+        <rect x="16" y="96" width="112" height="32" rx="8" fill="#111a2e" stroke="#ff5ecb" stroke-opacity="0.26" stroke-width="1"/>
+        <circle cx="27" cy="112" r="2.2" fill="#ff5ecb"/>
+        <text x="35" y="116" font-family="Segoe UI,system-ui,sans-serif" font-size="10.8" font-weight="600" fill="#e2e8f0">Whisper AI</text>
+        <rect x="136" y="96" width="112" height="32" rx="8" fill="#111a2e" stroke="#ff5ecb" stroke-opacity="0.26" stroke-width="1"/>
+        <circle cx="147" cy="112" r="2.2" fill="#ff5ecb"/>
+        <text x="155" y="116" font-family="Segoe UI,system-ui,sans-serif" font-size="10.8" font-weight="600" fill="#e2e8f0">ElevenLabs</text>
+        <rect x="16" y="138" width="112" height="32" rx="8" fill="#111a2e" stroke="#ff5ecb" stroke-opacity="0.26" stroke-width="1"/>
+        <circle cx="27" cy="154" r="2.2" fill="#ff5ecb"/>
+        <text x="35" y="158" font-family="Segoe UI,system-ui,sans-serif" font-size="10.8" font-weight="600" fill="#e2e8f0">Live Speech AI</text>
+        <rect x="136" y="138" width="112" height="32" rx="8" fill="#111a2e" stroke="#ff5ecb" stroke-opacity="0.26" stroke-width="1"/>
+        <circle cx="147" cy="154" r="2.2" fill="#ff5ecb"/>
+        <text x="155" y="158" font-family="Segoe UI,system-ui,sans-serif" font-size="10.8" font-weight="600" fill="#e2e8f0">WebSockets</text>
+        <rect x="16" y="180" width="112" height="32" rx="8" fill="#111a2e" stroke="#ff5ecb" stroke-opacity="0.26" stroke-width="1"/>
+        <circle cx="27" cy="196" r="2.2" fill="#ff5ecb"/>
+        <text x="35" y="200" font-family="Segoe UI,system-ui,sans-serif" font-size="10.8" font-weight="600" fill="#e2e8f0">Streaming AI</text>
+        <rect x="136" y="180" width="112" height="32" rx="8" fill="#111a2e" stroke="#ff5ecb" stroke-opacity="0.26" stroke-width="1"/>
+        <circle cx="147" cy="196" r="2.2" fill="#ff5ecb"/>
+        <text x="155" y="200" font-family="Segoe UI,system-ui,sans-serif" font-size="10.8" font-weight="600" fill="#e2e8f0">ESP32 Sync</text>
+    </g>
+    <g transform="translate(894, 86)">
+      <rect width="264" height="240" rx="14" fill="#0b1222" fill-opacity="0.90" stroke="#ffffff" stroke-opacity="0.09" stroke-width="1"/>
+      <rect x="0" y="0" width="264" height="2.5" rx="1.25" fill="#38bdf8" opacity="0.85"/>
+      <text x="16" y="28" font-family="Consolas,Menlo,monospace" font-size="10.5" font-weight="700" fill="#38bdf8" letter-spacing="1.4">04 // DATA &amp; ML</text>
+      <text x="16" y="54" font-family="Segoe UI,system-ui,sans-serif" font-size="15.5" font-weight="800" fill="#f8fafc">DS, ML &amp; Core Stack</text>
+      <line x1="16" y1="74" x2="248" y2="74" stroke="#1e293b" stroke-width="1"/>
+
+      <!-- Floating 3D Isometric Cube Icon -->
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,0; 0,-5; 0,0" dur="5.8s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1"/>
+        <polygon points="214.95,16.0 234.0,27.0 234.0,49.0 214.95,38.0" fill="#38bdf8" fill-opacity="0.16"/>
+        <polygon points="234.0,27.0 253.05,16.0 253.05,38.0 234.0,49.0" fill="#0f172a" fill-opacity="0.85"/>
+        <polygon points="234.0,5.0 253.05,16.0 234.0,27.0 214.95,16.0" fill="#38bdf8" fill-opacity="0.32"/>
+          <line x1="234.0" y1="5.0" x2="253.05" y2="16.0" stroke="#38bdf8" stroke-opacity="0.85" stroke-width="1"/>
+          <line x1="253.05" y1="16.0" x2="234.0" y2="27.0" stroke="#38bdf8" stroke-opacity="0.85" stroke-width="1"/>
+          <line x1="234.0" y1="27.0" x2="214.95" y2="16.0" stroke="#38bdf8" stroke-opacity="0.85" stroke-width="1"/>
+          <line x1="214.95" y1="16.0" x2="234.0" y2="5.0" stroke="#38bdf8" stroke-opacity="0.85" stroke-width="1"/>
+          <line x1="214.95" y1="16.0" x2="214.95" y2="38.0" stroke="#38bdf8" stroke-opacity="0.85" stroke-width="1"/>
+          <line x1="234.0" y1="27.0" x2="234.0" y2="49.0" stroke="#38bdf8" stroke-opacity="0.85" stroke-width="1"/>
+          <line x1="253.05" y1="16.0" x2="253.05" y2="38.0" stroke="#38bdf8" stroke-opacity="0.85" stroke-width="1"/>
+          <line x1="214.95" y1="38.0" x2="234.0" y2="49.0" stroke="#38bdf8" stroke-opacity="0.85" stroke-width="1"/>
+          <line x1="234.0" y1="49.0" x2="253.05" y2="38.0" stroke="#38bdf8" stroke-opacity="0.85" stroke-width="1"/>
+      </g>
+
+      <!-- Tech Pills -->
+        <rect x="16" y="96" width="112" height="32" rx="8" fill="#111a2e" stroke="#38bdf8" stroke-opacity="0.26" stroke-width="1"/>
+        <circle cx="27" cy="112" r="2.2" fill="#38bdf8"/>
+        <text x="35" y="116" font-family="Segoe UI,system-ui,sans-serif" font-size="10.8" font-weight="600" fill="#e2e8f0">Python · ML</text>
+        <rect x="136" y="96" width="112" height="32" rx="8" fill="#111a2e" stroke="#38bdf8" stroke-opacity="0.26" stroke-width="1"/>
+        <circle cx="147" cy="112" r="2.2" fill="#38bdf8"/>
+        <text x="155" y="116" font-family="Segoe UI,system-ui,sans-serif" font-size="10.8" font-weight="600" fill="#e2e8f0">FastAPI · Jupyter</text>
+        <rect x="16" y="138" width="112" height="32" rx="8" fill="#111a2e" stroke="#38bdf8" stroke-opacity="0.26" stroke-width="1"/>
+        <circle cx="27" cy="154" r="2.2" fill="#38bdf8"/>
+        <text x="35" y="158" font-family="Segoe UI,system-ui,sans-serif" font-size="10.8" font-weight="600" fill="#e2e8f0">Power BI · SQL</text>
+        <rect x="136" y="138" width="112" height="32" rx="8" fill="#111a2e" stroke="#38bdf8" stroke-opacity="0.26" stroke-width="1"/>
+        <circle cx="147" cy="154" r="2.2" fill="#38bdf8"/>
+        <text x="155" y="158" font-family="Segoe UI,system-ui,sans-serif" font-size="10.8" font-weight="600" fill="#e2e8f0">Next.js · React</text>
+        <rect x="16" y="180" width="112" height="32" rx="8" fill="#111a2e" stroke="#38bdf8" stroke-opacity="0.26" stroke-width="1"/>
+        <circle cx="27" cy="196" r="2.2" fill="#38bdf8"/>
+        <text x="35" y="200" font-family="Segoe UI,system-ui,sans-serif" font-size="10.8" font-weight="600" fill="#e2e8f0">Mongo · SQLite</text>
+        <rect x="136" y="180" width="112" height="32" rx="8" fill="#111a2e" stroke="#38bdf8" stroke-opacity="0.26" stroke-width="1"/>
+        <circle cx="147" cy="196" r="2.2" fill="#38bdf8"/>
+        <text x="155" y="200" font-family="Segoe UI,system-ui,sans-serif" font-size="10.8" font-weight="600" fill="#e2e8f0">Cloudflare</text>
+    </g>
+</svg>
